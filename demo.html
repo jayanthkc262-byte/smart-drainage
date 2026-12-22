@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drainage monitoring • Scenario lab</title>
+<style>
+body{background:#e4f3f0;color:#103d43;font:17px/1.5 system-ui;margin:7vh auto;max-width:650px;padding:18px}main{background:white;border-radius:24px;padding:6%;box-shadow:0 15px 45px #10484812}h1{letter-spacing:-.05em;line-height:1.1}small{font-weight:bold;letter-spacing:.13em}input{width:100%;accent-color:#087f82}output{float:right;font-weight:bold}label{display:block;margin-top:22px}#well{height:140px;background:#ecf6f6;border-radius:10px;position:relative;overflow:hidden}#water{position:absolute;bottom:0;width:100%;background:linear-gradient(#3cc7c0,#117498);transition:height .2s}h2{font-size:22px}
+</style><main><small>SCENARIO LAB / SIMULATED</small><h1>Drainage monitor</h1>
+<div id="well"><div id="water"></div></div>
+<label>Surface clearance <output id="cm"></output><input id="gap" type="range" min="0" max="50" value="32"></label>
+<label>Flow rate <output id="rate"></output><input id="flow" type="range" min="0" max="20" value="9"></label>
+<h2 id="status" aria-live="polite"></h2><p>Try reducing the flow below 3 L/min and the clearance below 10 cm. These thresholds are for illustration only.</p></main>
+<script>
+const el=id=>document.getElementById(id);
+function update(){
+ const gap=Number(el('gap').value),flow=Number(el('flow').value);
+ el('water').style.height=(100-2*gap)+'%';
+ el('cm').value=gap+' cm'; el('rate').value=flow+' L/min';
+ el('status').textContent=gap<10?(flow<3?'Possible restriction':'High water level'):(flow<3?'Low flow alone is inconclusive':'Normal scenario');
+}
+document.addEventListener('input',update);update();
+</script></html>
