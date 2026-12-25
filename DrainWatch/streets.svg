@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+<defs>
+<pattern id="a" width="87" height="63" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+<rect width="87" height="63" fill="#122435"/><path d="M0 0h87v63H0ZM0 12h87M0 37h87M28 0v63M59 0v63M16 37v26M71 12v25" fill="none" stroke="#253b50" stroke-width="1.6"/><path d="M5 18h16v13H5zM34 43h20v15H34zM65 40h19v20H65z" fill="#192f42"/></pattern>
+<pattern id="b" width="72" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(29)"><rect width="72" height="60" fill="#132537"/><path d="M0 0h72v60H0ZM22 0v40M43 0v60M0 40h72M0 19h72M60 0v60" stroke="#263a4c" stroke-width="1.4" fill="none"/></pattern></defs>
+<rect width="600" height="400" fill="url(#a)"/><path fill="url(#b)" d="M0 0H190L234 122 78 235 0 199ZM220 400 355 161 550 0h50v400Z"/>
+<path fill="#153a3b" d="M0 98 53 78 99 129 70 167 0 149ZM318 357l-55-36 36-69 50 38ZM368 0l30 66 72-21L457 0ZM154 242l45-16 18 38-45 19Z"/>
+<path fill="#154361" d="M396 199q37-33 52-8t58 9q13 6 1 19t-37 7q-21-6-36 6t-39-3q-11-10 1-30ZM84 302q23-30 32 4t-8 36-32-20ZM130 26q-31 28-48 2t10-23 38 21Z"/>
+<g stroke="#364c5f" fill="none" stroke-width="3"><path d="M-10 197 77 235 208 136 365 153 552-10M-4 286 201 220 311 230 362 150 611 97M184-10 232 120 202 220 257 412M201 420 363 151 279-15M260 240 409 321 557 246 607 271M530 420 400 321 444 252 538 247 611 122M0 63 130 60 184 87 192 124 90 276 122 414M475 0l54 70 5 132"/>
+<path stroke-width="6" d="M-10 332 66 352 202 298 316 280Q333 278 347 262L400 166 630 186M75-20 139 106 295 92 353 195 389 362 377 440"/>
+<path stroke="#132438" stroke-width="2" d="M-10 332 66 352 202 298 316 280Q333 278 347 262L400 166 630 186M75-20 139 106 295 92 353 195 389 362 377 440"/>
+</g></svg>

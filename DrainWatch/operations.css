@@ -1,0 +1,74 @@
+#alertBadge{background:#ffe3af;color:#763c14;font-size:.8rem;font-weight:700;border-radius:6px;padding:2px 6px;margin-left:auto}
+.logHead,.logActions,.logBar,.linkTools,.weatherTools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.logHead{justify-content:space-between;margin-bottom:14px}
+.logHead h2{margin-bottom:3px}
+.logHead p,.archivePanel>p,.forecastPanel>p,#outlook .fine{font-size:.925rem}
+.logBar{margin:10px 0 18px}
+.logBar input{flex:1;min-width:140px}
+.logBar input,.logBar select,.logBar button{min-height:44px;font-size:1rem}
+.logBar select{min-width:175px}
+.logItem{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:15px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.logItem small{display:block;font-size:.875rem;line-height:1.5;color:var(--muted)}
+.logItem .logIcon{display:grid;place-items:center;color:var(--amber);height:41px;width:41px;border-radius:12px;background:color-mix(in srgb,currentColor 10%,transparent)}
+.logItem.critical .logIcon{color:var(--bad)}.logItem.normal .logIcon{color:var(--teal)}.logItem.test .logIcon{color:var(--blue)}
+.logItem .logActions{justify-content:flex-end;font-size:.875rem;color:var(--muted)}
+.logItem .logActions button{min-height:40px}
+.logItem .logActions button:first-child{background:var(--tint);padding:0 12px}
+.logEmpty{text-align:center;color:var(--muted);padding:46px 12px;background:var(--small);border-radius:12px;margin-bottom:16px}
+.logEmpty strong{display:block;color:var(--fg);margin:8px 0}
+#logFoot{border-top:1px solid var(--line);padding-top:16px}
+#panel .logItem{gap:8px;grid-template-columns:auto minmax(0,1fr)}
+#panel .logItem p{margin:1px 0 3px}
+#panel .logActions{grid-column:2;justify-content:flex-start}
+#panel .logActions:empty{display:none}
+.linkTools{margin-block:10px 16px}
+#pairTimeline{max-height:390px;overflow:auto}
+.weatherTools{gap:2px}
+.weatherTools button{padding:2px 6px;font-size:.875rem;gap:5px;color:var(--teal)}
+.weatherTools button:hover,.weatherTools [aria-pressed=true]{background:var(--tint)}
+.weatherTools button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--teal)}
+.streetTools{flex-wrap:wrap;justify-content:flex-end}
+.forecastPanel .cap{flex-wrap:wrap;margin-bottom:12px}
+.forecastPanel .cap select{min-width:160px}
+.fGrid{display:grid;grid-template-columns:minmax(210px,.84fr) minmax(0,1.25fr);gap:5%;align-items:center}
+.fGrid svg{width:100%;display:block}
+.fGrid .stats{gap:18px;font-size:.94rem;color:var(--muted)}
+.fGrid .stats b{margin-top:4px;font-size:1.18rem}
+.fGrid .legend{justify-content:center;margin-top:6px}
+#outlook .fine{padding-top:15px;border-top:1px solid var(--line);margin-top:20px}
+.outcome b{font-size:1.65rem;letter-spacing:-.04em}
+#watchRanking{margin-top:14px}
+#watchRanking h3{margin:18px 0 9px}
+.watchRow{display:grid;text-align:left;grid-template-columns:12px minmax(0,1fr) minmax(90px,15%) minmax(105px,16%);align-items:center;gap:10px;min-height:52px;text-wrap:wrap;padding:8px 12px;width:100%;background:none;border:0;border-radius:0;border-top:1px solid var(--line);font-size:.95rem}
+.watchRow b,.watchRow span:last-child{text-align:right}
+.watchRow i{background:currentColor}.watchRow .dim{color:#87928c}
+.watchRow:hover{background:var(--small)}
+.watchKey{background:var(--small);font-size:.875rem;color:var(--muted);border:0;min-height:38px;border-radius:7px}
+.watchKey span:nth-child(3){text-align:right}
+#riskSpots{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+#riskSpots span{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,currentColor,transparent);opacity:.62;color:#51bf84}
+#riskSpots .dim{color:#7b8890}#riskSpots .warn{color:#ffa91d;z-index:1}#riskSpots .bad{color:#ef3e25;z-index:2}
+#geoPins .geoPin:focus-visible{outline:3px solid #0d6052}
+@media(max-width:760px){
+ .fGrid{grid-template-columns:minmax(0,1fr);gap:18px}.fGrid .stats{gap:12px}
+ .watchRow{grid-template-columns:10px minmax(0,1fr) 60px 82px;gap:6px;font-size:.865rem;padding-inline:2px}
+ .logBar input,.logBar select{width:100%;min-width:0}
+ .logBar input{flex:1 0 55%}
+ .logItem{grid-template-columns:auto minmax(0,1fr);gap:10px}
+ .logActions{grid-column:2;justify-content:flex-start}
+ .logActions:empty{display:none}
+ .logItem .logIcon{width:36px;height:36px}
+ .mapStyles button{padding-inline:7px}
+ .weatherTools button,.streetTools button{min-height:35px}
+ .streetTools{width:100%;gap:4px;justify-content:space-between}
+ .assetLine:has(.streetTools){gap:0}
+ .streetTools .streetToggle{gap:4px}
+}
+@media(max-width:440px){
+ .weatherTools svg{display:none}
+ .weatherTools button,.streetTools button{font-size:.805rem;padding-inline:3px}
+ .streetTools,.weatherTools{gap:2px}
+ .mapStyles button{padding-inline:5px;font-size:.8rem}
+ .watchRow{grid-template-columns:8px minmax(0,1fr) 55px 70px}
+ .fGrid .legend{font-size:.83rem;gap:10px}
+}

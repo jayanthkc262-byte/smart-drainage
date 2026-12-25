@@ -1,0 +1,48 @@
+#mobileButton{gap:7px;flex-shrink:0;color:var(--teal);background:var(--tint);border-color:transparent;white-space:nowrap;min-height:40px}
+#mobileButton:hover,#mobileButton.active{background:var(--teal);color:var(--ink)}
+#mobileButton svg{width:18px}
+dialog:has(.mobileBody){width:min(95%,504px);max-height:92dvh;overscroll-behavior:contain;border-radius:19px}
+dialog:has(.mobileBody) .dialoghead{padding:15px 22px}
+dialog:has(.mobileBody) .dialoghead h2{font-size:1.35rem}
+dialog:has(.mobileBody) #panel{padding:16px 22px 23px}
+.mobileBody .alertTabs,.alertBtns,.alertStatus,.alertStatus>div,.linkedHead,.maxRow{display:flex;align-items:center;gap:10px}
+.mobileBody .alertTabs{background:var(--small);padding:4px;border-radius:13px;gap:4px;margin-bottom:20px}
+.mobileBody button:not(.link){min-height:44px;white-space:normal;padding:7px 13px;font-size:.94rem}
+.mobileBody .alertTabs button{flex:1;border-color:transparent;padding:5px 6px;gap:6px;color:var(--muted)}
+.mobileBody .alertTabs [aria-pressed=true]{box-shadow:0 1px 4px #10362e1a;border-color:var(--line);background:var(--panel);color:var(--teal)}
+.mobileBody .alertStatus>span,.popSymbol{display:grid;place-items:center;background:var(--tint);color:var(--teal);width:40px;height:40px;border-radius:11px;flex-shrink:0}
+.alertStatus>div{flex:1;flex-wrap:wrap;justify-content:space-between;gap:5px}
+.statusFlag,.linkedHead{color:var(--teal);font-weight:bold}
+.statusFlag,.maxRow span{font-size:.875rem}
+.maxRow{justify-content:space-between}
+.maxRow span{color:var(--muted)}
+#panel .mobileBody p{font-size:1rem;line-height:1.43;margin:9px 0 14px}
+.alertBtns{flex-wrap:wrap}
+.alertBtns button:not(.link){flex:auto}
+.mobileBody .ask,.mobileBody .ask:hover{background:#12634d;color:white;border-color:transparent}
+.mobileBody .ask:not(:disabled):hover{background:#0c4a3b;color:white}
+#panel .mobileBody .alertHelp,#panel .mobileBody #feedback,#panel .mobileBody #receivedInfo,#panel .mobileBody .pairHint{margin:13px 0 0;padding:12px 14px;border-radius:12px;background:var(--small);font-size:.9rem;color:var(--muted)}
+#panel .mobileBody #receivedInfo{background:var(--tint);color:var(--fg);margin:12px 0}
+.mobileBody #delivery:not(:empty){font-size:.94rem}
+#panel .mobileBody form{flex-wrap:wrap;justify-content:space-between}
+#panel .mobileBody form input{font-size:1rem;min-height:43px}
+#joinForm input{min-width:120px;flex:1;font-family:var(--mono);text-transform:uppercase;letter-spacing:.02em}
+#pairArea .pairKey{text-align:center;font:1.28rem var(--mono);letter-spacing:.04em}
+#inviteQR{display:block;width:min(58%,196px);margin:0 auto 12px;border-radius:12px;border:1px solid var(--line);image-rendering:pixelated}
+.linkedHead{font-size:1.1rem}
+.method{border-block:1px solid var(--line);padding:14px 0;margin:12px 0}
+#panel .method p{margin:4px 0 0}
+#mobilePopup{position:fixed;z-index:101;inset:max(16px,env(safe-area-inset-top)) 0 auto;margin:0 auto;display:flex;align-items:flex-start;gap:13px;background:#103e33;color:#fff;width:min(94%,440px);max-width:94%;padding:15px 12px 15px 16px;border:1px solid #a6e1ca80;border-radius:17px;box-shadow:0 10px 48px #0115104d;font:1rem/1.4 DM,sans-serif}
+#mobilePopup[popover]:not(:popover-open){display:none}
+#mobilePopup.high{background:#842e24;border-color:#ff9982}
+#mobilePopup .popSymbol{background:#ffffff1c;color:#fff}
+#mobilePopup div div{font-size:.92rem;color:#effffb;margin-top:4px}
+#mobilePopup .icon,#mobilePopup .link{color:#fff;background:none}
+#mobilePopup .link{padding-left:0;text-decoration:underline}
+#mobilePopup .icon{margin-left:auto}
+#mobilePopup .icon:hover{background:#ffffff21}
+@media(prefers-reduced-motion:no-preference){#mobilePopup{animation:noticeIn .22s ease-out}@keyframes noticeIn{from{opacity:.3;transform:translateY(-18px)}to{opacity:1;transform:none}}}
+@media(max-width:1320px){.heading{flex-wrap:wrap}.heading .actions{flex-wrap:wrap}}
+@media(max-width:1150px){.heading .actions .export span{display:none}.heading .actions .export{padding-inline:10px}.heading .actions{gap:8px}}
+@media(max-width:650px){.heading .actions{flex-wrap:nowrap}.heading .actions .city select{min-width:0;padding-right:19px}.heading #mobileButton{padding-inline:10px;font-size:.91rem;gap:4px}.heading .actions .export{min-height:40px;width:41px;flex-shrink:0}.heading .actions .city{overflow:hidden}.heading .actions .city svg{z-index:1}#toast:not([hidden]){display:grid;grid-template-columns:1fr auto;bottom:max(14px,env(safe-area-inset-bottom));gap:8px;padding:14px}#toast>div{grid-column:1/-1}#toast button{min-height:41px}dialog:has(.mobileBody) #panel{padding:12px 15px 20px}dialog:has(.mobileBody) .dialoghead{padding:11px 15px}}
+@media(max-width:385px){.heading .actions{gap:6px}.heading #mobileButton{padding-inline:8px}.heading #mobileButton svg{display:none}.mobileBody .alertTabs button{font-size:.88rem}.mobileBody button:not(.link){padding-inline:9px;font-size:.9rem}.alertBtns{gap:6px}.alertStatus>span{display:none}#mobilePopup{gap:10px}#mobilePopup .popSymbol{display:none}}

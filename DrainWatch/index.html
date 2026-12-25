@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMART CITY DRAINAGE MONITORING SYSTEM WITH REAL-TIME BLOCKAGE DETECTION USING IoT AND MULTI-SENSOR FUSION</title>
+<meta name="description" content="Explore the simulated Karnataka drainage network. Compare stations, monitor flow and simulate a blockage, or open a local USB sensor session.">
+<meta name="theme-color" content="#103f35"><link rel="icon" href="mark.svg"><link rel="stylesheet" href="live.css"><link rel="stylesheet" href="map.css"><link rel="stylesheet" href="project.css">
+<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="drain-192.png"><link rel="stylesheet" href="mobile.css">
+<link rel="stylesheet" href="operations.css"></head><body class="console">
+<aside id="rail">
+<a class="brand" href="index.html"><img src="mark.svg" alt="" width="38" height="38">DrainWatch</a>
+<div class="railGroup">Monitoring</div><nav aria-label="Monitoring"></nav>
+<div class="railGroup">Tools</div>
+<div class="railLinks"><button class="flat" data-act="ai" data-symbol="ai">AI assistant</button>
+<a href="device.html" data-symbol="chip">ESP32 monitor</a>
+<button class="flat" data-act="report" data-symbol="file">Reports</button>
+<button class="flat" data-act="levels" data-symbol="inbox">Alert settings</button></div>
+<div class="railFoot railLinks"><button class="flat" data-act="settings" data-symbol="settings">Settings</button>
+<button class="flat" data-act="about" data-symbol="info">Model guide</button>
+<button class="flat" data-act="Project" data-symbol="book">Project &amp; components</button></div>
+</aside>
+<button aria-label="Close navigation" class="shade" data-act="menu"></button>
+<div class="desk"><header class="bar">
+<button class="icon flat menu" aria-label="Open navigation" data-act="menu" data-symbol="menu" aria-controls="rail" aria-expanded="false"></button>
+<div class="project">SMART CITY DRAINAGE MONITORING SYSTEM <span>WITH REAL-TIME BLOCKAGE DETECTION USING IoT AND MULTI-SENSOR FUSION</span></div>
+<div class="utilities"><div class="clock" data-symbol="clock"><time id="clock"></time></div>
+<button class="flat icon" aria-label="Notifications" data-act="inbox" data-symbol="inbox"></button>
+<button data-act="ai" data-symbol="ai" class="ask">Ask AI</button></div>
+</header>
+<main class="shell">
+<div class="heading"><div class="location"><h1>Network overview</h1><span id="sub" class="live"><i></i>Live simulation</span></div>
+<div class="actions"><div class="city" data-symbol="pin"><select aria-label="Karnataka district" id="district"></select></div><button data-act="levels" id="mobileButton" data-symbol="mobile">Mobile alerts</button><button class="export" data-act="report" data-symbol="report" aria-label="Export report"><span>Export report</span></button></div></div>
+<div id="content"></div>
+<footer><span>Synthetic readings · Illustrative routes</span><a href="device.html">Connect ESP32</a><a href="replay/index.html">Reference replay</a></footer>
+</main></div>
+<aside role="alert" id="toast" hidden></aside>
+<dialog aria-labelledby="panelTitle"><div class="dialoghead"><h2 id="panelTitle"></h2><button class="icon flat" aria-label="Close dialog" data-act="close" data-symbol="close"></button></div><div id="panel"></div></dialog>
+<script src="clock.js"></script><script src="model.js"></script><script src="hydraulics.js"></script><script src="debris.js"></script><script src="flow.js"></script><script src="ui.js"></script><script src="exports.js"></script><script src="assistant.js"></script><script src="map-data.js"></script><script src="map.js"></script><script src="street.js"></script><script src="project.js"></script><script src="qr.js"></script><script src="mobile.js"></script><script src="alerts.js"></script><script src="operations.js"></script><script src="monitor.js"></script>
+</body></html>

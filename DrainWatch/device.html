@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMART CITY DRAINAGE MONITORING SYSTEM WITH REAL-TIME BLOCKAGE DETECTION USING IoT AND MULTI-SENSOR FUSION</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="live.css"><link rel="stylesheet" href="device.css">
+</head><body class="usb">
+<header><div class="shell mast"><a class="brand" href="index.html"><img src="mark.svg" alt="" width="32">Drain<span>Watch</span></a>
+<a class="usbLink" href="index.html" target="_blank" rel="noopener">Simulation</a></div></header>
+<main class="shell">
+<div class="project">SMART CITY DRAINAGE MONITORING SYSTEM <span>WITH REAL-TIME BLOCKAGE DETECTION USING IoT AND MULTI-SENSOR FUSION</span></div>
+<div class="heading"><h1>Live sensor monitor</h1><time id="clock"></time></div>
+<div id="hardwareAlarm" role="alert" hidden></div>
+<div id="content">
+<div class="layout">
+<section class="card mainpanel">
+<div class="cap"><h2><span class="nodeid" id="identity">ESP32</span> <span id="status" class="pill dim">Waiting for sensor</span></h2><button class="link" id="export" disabled>Export CSV</button></div>
+<div class="scene manhole"><div class="sky"></div><div class="base"></div><div class="pipe"><canvas id="water" aria-label="Water level and flow indicators from valid readings"></canvas><div class="ruler"></div><span id="quality">No sensor data</span></div><div class="flowDir">Measured section <span id="motion">Waiting for a valid depth</span></div></div>
+<div class="readings" id="core"></div>
+</section>
+<section class="card connect">
+<div class="cap"><h2>USB connection</h2><span class="quiet">Read only</span></div>
+<form id="connect">
+<label>Serial output<select id="baud"><option value="115200">ESP32 JSON · 115200 baud</option><option value="9600">Legacy text · 9600 baud</option><option value="115200-text">Legacy text · 115200 baud</option></select></label>
+<div class="pair"><label>Mount height (cm)<input id="height" type="number" min="0.1" max="600" step="0.1" placeholder="Measured"></label><label>Max. depth (cm)<input id="max" type="number" min="3.1" step="0.1" max="600" placeholder="Alert limit"></label></div>
+<p id="rule">Enter measured height for depth. Set a limit for alarms. Both require verified ultrasonic readings. Leave blank for raw readings.</p>
+<button type="submit" class="clear" id="start">Connect ESP32</button><button type="button" class="block" id="stop" hidden>Disconnect</button>
+</form>
+<label class="toggle"><input id="allow" type="checkbox"> Desktop level notifications</label>
+<div id="feedback" role="status">Connect the board by USB, close Serial Monitor and select its port. Data stays in this tab.</div>
+</section></div>
+<section class="card timing">
+<div>ESP32 sample time<b id="measured">—</b></div>
+<div>Received by laptop<b id="receipt">—</b></div>
+<div>Last packet age<b id="age">—</b></div>
+<div>Accepted packets<b id="count">0</b></div>
+</section>
+<div class="readings" id="secondary"></div>
+<div class="layout">
+<section class="card"><div class="cap"><h2>Measured depth</h2><span class="quiet">Last 5 min · cm</span></div><svg viewBox="0 0 660 155" id="history" role="img" aria-label="Five minutes of measured water depth"></svg></section>
+<section class="card"><h2>Event log</h2><div id="events">No events yet.</div></section>
+</div>
+<section class="card"><details><summary>Connection and alarm rules</summary>
+<p>Use the supplied ESP32 JSON firmware for quality flags. Each verified air gap is subtracted from the measured height above the channel floor. The maximum alert opens when depth reaches the limit and rearms 3 cm below it. Unknown readings keep an open warning active. Disconnecting ends the session. Download the CSV before connecting a new session.</p>
+<p>Possible blockage requires a verified rise of 5 cm or more with a positive flow of at most 1 L/min over 10–15 seconds. Zero pulses are ambiguous. The warning clears after at least 5 seconds of flow at or above 4 L/min and an air gap of at least 8 cm. After 30 seconds without fresh data the monitor hides current readings.</p>
+<p>Legacy text uses the next Gas header to finish each record. Legacy measurements have no verified quality or sample clock. Water Flow means total litres. A separate Flow field is a rate. Use the private gateway for TCP-only devices.</p>
+<p>All times use IST. The clock follows your computer. The device sample time appears only when provided. USB receipt time is used for untimed packets. Keep this page open for local alarms. Browser notifications require permission.</p>
+</details></section>
+</div>
+<footer>Engineering prototype · Local sensor data only · No field validation</footer></main>
+<script src="clock.js"></script><script src="sensor-core.js"></script><script src="device.js"></script>
+</body></html>

@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "DrainWatch · Drainage monitoring",
+  "short_name": "DrainWatch",
+  "description": "Karnataka drainage simulator and paired station alerts.",
+  "start_url": "./#alerts",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#103e33",
+  "icons": [
+    {"src":"drain-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"drain-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
