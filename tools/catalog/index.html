@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart City Drainage Monitoring System with Real-Time Blockage Detection Using IoT and Multi-Sensor Fusion · Datasets</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/data/catalog.css">
+</head>
+<body>
+<header><div><a class="brand" href="/"><img src="/mark.svg" width="35" alt="">Smart City Drainage</a><span class="tag">Local workspace</span><a class="back" href="/">Dashboard ↗</a></div></header>
+<main>
+<div class="title"><div><small>ENGINEERING DATA</small><h1>Dataset explorer</h1><p>Inspect a fixed simulation run. The live dashboard runs independently.</p></div><a class="guide" href="/datasets/README.md" download>Data dictionary ↓</a></div>
+<div id="error" role="alert"></div>
+<section class="plot">
+<div class="row"><div><small>STATION HISTORY · 10 MINUTES</small><h2 id="place">Loading…</h2></div><label>Station<select id="site"></select></label></div>
+<div class="stats"><div>Peak depth<strong id="peak"></strong></div><div>First warning<strong id="warn"></strong></div><div>Peak outflow<strong id="rate"></strong></div><div>Missing depth<strong id="gaps"></strong></div></div>
+<div class="graphic"><div><div class="legend"><span>Depth (cm)</span><span>Alert limit</span></div><svg id="graph" role="img" aria-label="Depth during the ten minute test. Breaks indicate missing readings." viewBox="0 0 680 208"></svg><label class="readout"><input type="range" min="1" max="600" value="125" aria-label="Inspect second"><output id="readout"></output></label></div><div><h3>Event timeline</h3><div id="events"></div></div></div>
+</section>
+<div class="title"><div><h2>Data files <span id="total"></span></h2><p>Simulated and illustrative data only. The ESP32 template is empty.</p></div><label>Collection<select id="group"><option>All datasets</option></select></label></div>
+<section class="files"><div id="list" aria-label="Available datasets"></div><article><div class="row"><h3 id="filename"></h3><a id="get" class="guide" download>Download ↓</a></div><p id="note"></p><div class="table" tabindex="0"><table><thead id="headers"></thead><tbody id="rows"></tbody></table></div><p id="size"></p></article></section>
+<footer>Smart City Drainage &nbsp; / &nbsp; Karnataka · Synthetic engineering data</footer>
+</main>
+<script src="/data/catalog.js"></script>
+</body>
+</html>
