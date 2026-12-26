@@ -11,7 +11,7 @@ function local(file, ref) {
   assert(target.startsWith(process.cwd()+path.sep), 'Reference leaves repository')
   assert(fs.statSync(target).isFile() || fs.statSync(target).isDirectory(),ref)
 }
-for (const file of ['index.html',app+'/index.html',app+'/replay/index.html',app+'/device.html']) {
+for (const file of ['index.html','demo.html',app+'/index.html',app+'/replay/index.html',app+'/device.html']) {
   for (const [,ref] of read(file).matchAll(/(?:href|src)="([^"]+)"/g)) local(file,ref)
 }
 assert(read('index.html').includes('./DrainWatch/'))

@@ -44,6 +44,11 @@ class LocalhostChecks(unittest.TestCase):
     def test_dashboard(self):
         html=self.get('/')
         self.assertIn(b'href="/data/"',html)
+        lab=self.get('/demo.html')
+        self.assertIn(b'href="./index.html"',lab)
+        self.assertIn(b'./manhole.png',lab)
+        self.assertNotIn(b'./DrainWatch/',lab)
+        self.get('/.env.example',404)
         self.assertIn(b'Dataset explorer',self.get('/data/'))
         for path in ['/data/catalog.js','/data/catalog.css','/datasets/README.md','/mark.svg','/mobile.js','/model.js','/device.html','/monitor.js']:
             self.assertTrue(self.get(path),path)

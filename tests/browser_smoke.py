@@ -17,6 +17,19 @@ with sync_playwright() as pl:
  url='http://127.0.0.1:%d/'%http.server_port
  page.goto(url+'demo.html')
  assert page.locator('#status').inner_text()=='Normal scenario'
+ for button, status, level in [
+  ('Low flow','Low flow alone is inconclusive','18 cm'),
+  ('High water','High water level','43 cm'),
+  ('Restriction','Possible restriction','45 cm'),
+  ('Normal flow','Normal scenario','18 cm')]:
+  page.get_by_role('button',name=button,exact=True).click()
+  assert page.locator('#status').inner_text()==status
+  assert page.locator('#depth').inner_text()==level
+ page.set_viewport_size({'width':390,'height':844})
+ assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+ page.set_viewport_size({'width':1440,'height':960})
+ page.get_by_role('link',name='Open dashboard').click()
+ page.wait_for_url('**/DrainWatch/index.html')
  page.goto(url)
  page.wait_for_url('**/DrainWatch/')
  page.wait_for_selector('h1')
