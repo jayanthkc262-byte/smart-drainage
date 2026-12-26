@@ -1,0 +1,211 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start localhost and dataset explorer",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "localhost.py"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/d",
+          "/c",
+          "Start-Windows.cmd",
+          "--server-only"
+        ]
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Open monitoring map",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/monitor.py",
+        "--map"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/c",
+          "Open-Map.cmd"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Open ESP32 USB monitor",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/monitor.py"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/c",
+          "Connect-ESP32.cmd"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Private console",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "manage.py",
+        "local"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/c",
+          "Private-Console.cmd"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Send synthetic bench sequence",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "manage.py",
+        "simulate"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/c",
+          "Run-Simulator.cmd"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Unit tests",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "windows": {
+        "command": ".venv/Scripts/python.exe"
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Build ESP32",
+      "type": "process",
+      "command": "pio",
+      "args": [
+        "run",
+        "-d",
+        "hardware"
+      ],
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "Test live logic",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "tests/live.cjs"
+      ],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test usb logic",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "tests/usb.cjs"
+      ],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Start independent DN-04 simulation",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "station-watch.mjs",
+        "4"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Test station sender offline",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "station-watch.mjs",
+        "--self-test"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Check the 20 datasets and local server",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_localhost.py",
+        "-v"
+      ],
+      "problemMatcher": [],
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_localhost.py",
+          "-v"
+        ]
+      }
+    },
+    {
+      "label": "Create SQLite dataset copy in var",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/dataset_db.py"
+      ],
+      "problemMatcher": [],
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "tools/dataset_db.py"
+        ]
+      }
+    }
+  ]
+}
