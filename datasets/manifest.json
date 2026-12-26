@@ -1,0 +1,381 @@
+{
+  "provenance": "Synthetic educational samples and illustrative map layouts only.",
+  "network_seed": 251226,
+  "sample_seconds": 1,
+  "files": [
+    {
+      "name": "telemetry.csv",
+      "group": "Network",
+      "description": "One row per station per second during the ten-minute simulation.",
+      "rows": 108000,
+      "columns": [
+        "station_id",
+        "elapsed_s",
+        "depth_cm",
+        "gap_cm",
+        "inflow_lpm",
+        "flow_lpm",
+        "discharge_lpm",
+        "tail_depth_cm",
+        "rain_mm_h",
+        "spill_lpm",
+        "blockage_pct",
+        "gas_adc",
+        "temp_c",
+        "humidity_pct",
+        "material",
+        "water_mode",
+        "link_ok",
+        "echo_ok",
+        "alert_block",
+        "alert_level",
+        "alert_spill",
+        "alert_offline",
+        "alert_echo",
+        "alert_gas",
+        "source"
+      ],
+      "bytes": 10296116,
+      "sha256": "4ad5fea1278013c38e9e12c7484c1e3ce7b88a564f54c105a8225694d628ff2f"
+    },
+    {
+      "name": "events.csv",
+      "group": "Network",
+      "description": "Alarm and recovery transitions, linked by station and elapsed second.",
+      "rows": 1326,
+      "columns": [
+        "station_id",
+        "elapsed_s",
+        "event_type",
+        "event_name",
+        "depth_cm",
+        "evidence"
+      ],
+      "bytes": 105355,
+      "sha256": "062f74da921e070125a54c471672b36e430e8570417571c3534d84aecce51c13"
+    },
+    {
+      "name": "controls.csv",
+      "group": "Network",
+      "description": "Interventions applied before each indicated sample.",
+      "rows": 2025,
+      "columns": [
+        "station_id",
+        "elapsed_s",
+        "parameter",
+        "value"
+      ],
+      "bytes": 40538,
+      "sha256": "ed0c0828c2b28725f59b3c995beee11c6cd57bff173ce051f1c1ff6451a3e626"
+    },
+    {
+      "name": "stations.csv",
+      "group": "Geography",
+      "description": "All 180 illustrative sites with coordinates, model limits and presets.",
+      "rows": 180,
+      "columns": [
+        "station_id",
+        "district",
+        "route_id",
+        "location",
+        "asset_type",
+        "position",
+        "latitude",
+        "longitude",
+        "default_material",
+        "default_water",
+        "model_height_cm",
+        "limit_cm",
+        "provenance"
+      ],
+      "bytes": 17178,
+      "sha256": "75ff35fa30fcc09a9d6bf039c9500644ab796e473fb611ce59030c182f4ca29a"
+    },
+    {
+      "name": "stations.geojson",
+      "group": "Geography",
+      "description": "Fictional points in longitude, latitude order for GIS software.",
+      "rows": 180,
+      "columns": [
+        "geometry",
+        "station_id",
+        "route_id",
+        "district",
+        "location",
+        "asset_type",
+        "provenance"
+      ],
+      "bytes": 74844,
+      "sha256": "bbd55547d7745ed35b4887aa74eb0153909c08ee5126070322db28c235f4279c"
+    },
+    {
+      "name": "districts.csv",
+      "group": "Geography",
+      "description": "Route and station totals by district scenario.",
+      "rows": 31,
+      "columns": [
+        "district",
+        "route_count",
+        "station_count"
+      ],
+      "bytes": 479,
+      "sha256": "75240088859b07d885d1ba603412dc6a2061c36010b2c473d8c0fb97cd6cd0f5"
+    },
+    {
+      "name": "routes.csv",
+      "group": "Geography",
+      "description": "The 36 illustrative drainage routes, each with five stations.",
+      "rows": 36,
+      "columns": [
+        "route_id",
+        "district",
+        "route_name",
+        "first_station",
+        "last_station",
+        "station_count"
+      ],
+      "bytes": 1494,
+      "sha256": "7fda70774e1f5d3aa27587a1e4f105ddb4159e4163a70e06fd7032cbf205bd75"
+    },
+    {
+      "name": "links.csv",
+      "group": "Geography",
+      "description": "Direction of flow between consecutive sites.",
+      "rows": 144,
+      "columns": [
+        "route_id",
+        "upstream",
+        "downstream"
+      ],
+      "bytes": 2462,
+      "sha256": "ad01207513db76763a8b80f7225d6c594ce7518b020ba4692c3bb85619f0a38d"
+    },
+    {
+      "name": "assets.csv",
+      "group": "Scenarios",
+      "description": "Asset types, display heights and relative storage factors.",
+      "rows": 5,
+      "columns": [
+        "asset_type",
+        "relative_storage",
+        "display_height_m",
+        "description"
+      ],
+      "bytes": 458,
+      "sha256": "db3d0b6f3c9de20bdd543ca7ef320821def012beeb56f6252798679c0521fbe0"
+    },
+    {
+      "name": "materials.csv",
+      "group": "Scenarios",
+      "description": "Debris obstruction and clearance settings.",
+      "rows": 7,
+      "columns": [
+        "material",
+        "name",
+        "build_points_s",
+        "clear_points_s",
+        "exponent",
+        "description"
+      ],
+      "bytes": 752,
+      "sha256": "7858d1040b7ee077993b0a1dda9115f9120ac33d45a32d2eeef647eb756714eb"
+    },
+    {
+      "name": "water_modes.csv",
+      "group": "Scenarios",
+      "description": "Visual water presets.",
+      "rows": 4,
+      "columns": [
+        "water_mode",
+        "name"
+      ],
+      "bytes": 85,
+      "sha256": "2a14a1d10b4433cf82d38ab9bbc30c54476dc641d7e98f2b3136ff3ea1468755"
+    },
+    {
+      "name": "ml_train.csv",
+      "group": "Machine learning",
+      "description": "Training windows from 540 independent runs.",
+      "rows": 8640,
+      "columns": [
+        "run_seed",
+        "scenario",
+        "end_s",
+        "latest_flow",
+        "mean_flow",
+        "gap_drop",
+        "min_gap",
+        "missing_fraction",
+        "label"
+      ],
+      "bytes": 754895,
+      "sha256": "b4df0da6a445bb523eda0a4762b5757188cfe6caad83eb63453dfdecf59dc7c1"
+    },
+    {
+      "name": "ml_test.csv",
+      "group": "Machine learning",
+      "description": "Held-out windows from 180 additional runs.",
+      "rows": 2880,
+      "columns": [
+        "run_seed",
+        "scenario",
+        "end_s",
+        "latest_flow",
+        "mean_flow",
+        "gap_drop",
+        "min_gap",
+        "missing_fraction",
+        "label"
+      ],
+      "bytes": 255806,
+      "sha256": "acb4bafb074c0050b36a4984d4c47082d018b5fc0af11398c373eb8903a92f40"
+    },
+    {
+      "name": "ml_samples.csv",
+      "group": "Machine learning",
+      "description": "All five-second generator samples before feature extraction.",
+      "rows": 12960,
+      "columns": [
+        "split",
+        "run_seed",
+        "scenario",
+        "sample_s",
+        "onset_s",
+        "flow_lpm",
+        "gap_cm"
+      ],
+      "bytes": 708216,
+      "sha256": "223c1d44ff480e5a37daf0d4b879af390f4675ef47a057a6be0b853865e56b7b"
+    },
+    {
+      "name": "ml_predictions.csv",
+      "group": "Machine learning",
+      "description": "Held-out labels and outputs for the saved forest and rule.",
+      "rows": 2880,
+      "columns": [
+        "run_seed",
+        "end_s",
+        "label",
+        "forest_score",
+        "forest_prediction",
+        "rule_prediction"
+      ],
+      "bytes": 91595,
+      "sha256": "17fa8dff9184a860a853ec9ff677cdf59190524b5b3da50f9052931493d8066f"
+    },
+    {
+      "name": "ml_metrics.csv",
+      "group": "Machine learning",
+      "description": "Counts and evaluation statistics on the synthetic test partition.",
+      "rows": 2,
+      "columns": [
+        "method",
+        "tp",
+        "fp",
+        "tn",
+        "fn",
+        "precision",
+        "recall",
+        "false_alarm_fraction"
+      ],
+      "bytes": 230,
+      "sha256": "5f659d19d1d777367b70b09d757b0aa85107f65ccc71a6fe112c48eb7396c3e7"
+    },
+    {
+      "name": "replay.csv",
+      "group": "Examples",
+      "description": "Eight-station historical teaching scenario, including warm-up.",
+      "rows": 279,
+      "columns": [
+        "station_id",
+        "elapsed_s",
+        "gap_cm",
+        "depth_cm",
+        "flow_lpm",
+        "gas_adc",
+        "temp_c",
+        "humidity_pct"
+      ],
+      "bytes": 8877,
+      "sha256": "eb698abf6ae949f7f58d35271596bb6a19497b80b6b259742bc59016497e856d"
+    },
+    {
+      "name": "incident_example.csv",
+      "group": "Examples",
+      "description": "Earlier synthetic Koramangala incident export with IST timestamps.",
+      "rows": 85,
+      "columns": [
+        "source",
+        "area",
+        "node",
+        "timestamp_ist",
+        "depth_cm",
+        "gap_cm",
+        "inlet_lpm",
+        "outlet_lpm",
+        "downstream_depth_cm",
+        "discharge_lpm",
+        "block_percent",
+        "rain_mm_h",
+        "spill_lpm",
+        "gas_adc",
+        "temp_c",
+        "humidity_pct",
+        "water_scenario",
+        "debris_scenario",
+        "events"
+      ],
+      "bytes": 13787,
+      "sha256": "3c46f4c6596167abe7cfe806c818b95d43ce281acb814fb6e51b90dc1cf5f8e0"
+    },
+    {
+      "name": "esp32_simulator.jsonl",
+      "group": "Examples",
+      "description": "Eleven synthetic frames for the private service.",
+      "rows": 11,
+      "columns": [
+        "v",
+        "source",
+        "device",
+        "boot",
+        "seq",
+        "ts",
+        "uptime_ms",
+        "gap_cm",
+        "flow_lpm",
+        "temp_c",
+        "humidity_pct",
+        "gas_adc",
+        "q"
+      ],
+      "bytes": 3632,
+      "sha256": "4f379db05bac4f5cccfeabe0c307b0b16df5de24635def04ddcf362924852723"
+    },
+    {
+      "name": "esp32_template.csv",
+      "group": "Examples",
+      "description": "Empty header matching the USB export. Keep future captures outside this folder.",
+      "rows": 0,
+      "columns": [
+        "source",
+        "device",
+        "boot",
+        "seq",
+        "sample_ist",
+        "received_ist",
+        "depth",
+        "gap_cm",
+        "flow_lpm",
+        "total_l",
+        "gas_adc",
+        "temp_c",
+        "humidity_pct",
+        "pulses",
+        "echo_quality",
+        "flow_quality"
+      ],
+      "bytes": 138,
+      "sha256": "bee20d6a5d6a0ffde450fd5e62631f197b1cb7bbfafd7046fb7eacafebc680ea"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+route_id,district,route_name,first_station,last_station,station_count
+R01,Bengaluru Urban,South East,DN-26,DN-06,5
+R02,Bengaluru Urban,North,DN-09,DN-12,5
+R03,Bengaluru Urban,East,DN-03,DN-08,5
+R04,Bengaluru Urban,Central,DN-16,DN-20,5
+R05,Bengaluru Urban,South,DN-21,DN-24,5
+R06,Bengaluru Urban,West,DN-02,DN-30,5
+R07,Bagalkote,Bagalkote,DN-31,DN-35,5
+R08,Ballari,Ballari,DN-36,DN-40,5
+R09,Belagavi,Belagavi,DN-41,DN-45,5
+R10,Bengaluru Rural,Bengaluru Rural,DN-46,DN-50,5
+R11,Bengaluru South,Bengaluru South,DN-51,DN-55,5
+R12,Bidar,Bidar,DN-56,DN-60,5
+R13,Chamarajanagar,Chamarajanagar,DN-61,DN-65,5
+R14,Chikkaballapur,Chikkaballapur,DN-66,DN-70,5
+R15,Chikkamagaluru,Chikkamagaluru,DN-71,DN-75,5
+R16,Chitradurga,Chitradurga,DN-76,DN-80,5
+R17,Dakshina Kannada,Dakshina Kannada,DN-81,DN-85,5
+R18,Davanagere,Davanagere,DN-86,DN-90,5
+R19,Dharwad,Dharwad,DN-91,DN-95,5
+R20,Gadag,Gadag,DN-96,DN-100,5
+R21,Hassan,Hassan,DN-101,DN-105,5
+R22,Haveri,Haveri,DN-106,DN-110,5
+R23,Kalaburagi,Kalaburagi,DN-111,DN-115,5
+R24,Kodagu,Kodagu,DN-116,DN-120,5
+R25,Kolar,Kolar,DN-121,DN-125,5
+R26,Koppal,Koppal,DN-126,DN-130,5
+R27,Mandya,Mandya,DN-131,DN-135,5
+R28,Mysuru,Mysuru,DN-136,DN-140,5
+R29,Raichur,Raichur,DN-141,DN-145,5
+R30,Shivamogga,Shivamogga,DN-146,DN-150,5
+R31,Tumakuru,Tumakuru,DN-151,DN-155,5
+R32,Udupi,Udupi,DN-156,DN-160,5
+R33,Uttara Kannada,Uttara Kannada,DN-161,DN-165,5
+R34,Vijayanagara,Vijayanagara,DN-166,DN-170,5
+R35,Vijayapura,Vijayapura,DN-171,DN-175,5
+R36,Yadgir,Yadgir,DN-176,DN-180,5

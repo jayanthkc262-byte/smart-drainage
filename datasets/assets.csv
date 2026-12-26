@@ -1,0 +1,6 @@
+asset_type,relative_storage,display_height_m,description
+Road culvert,0.9,1.5,Compare inlet and screen flow for ponding beneath the road.
+Manhole,1,3,Track the vertical clearance below the access cover.
+Tunnel sump,1.16,2.5,Track retained water under the roadway and the rate of drawdown.
+Trunk drain,1.25,4,Watch for sustained inflow above discharge in the main channel.
+Outfall,1.08,3.5,Check discharge leaving the route and water in the downstream store.

@@ -1,0 +1,181 @@
+station_id,district,route_id,location,asset_type,position,latitude,longitude,default_material,default_water,model_height_cm,limit_cm,provenance
+DN-01,Bengaluru Urban,R02,Hebbal,Tunnel sump,3,13.037,77.591,silt,runoff,50,45,illustrative
+DN-02,Bengaluru Urban,R06,Yeshwanthpur,Road culvert,1,13.029,77.535,tyre,runoff,50,45,illustrative
+DN-03,Bengaluru Urban,R03,Indiranagar,Road culvert,1,12.978,77.641,rubble,runoff,50,45,illustrative
+DN-04,Bengaluru Urban,R01,Koramangala,Manhole,2,12.937,77.623,plastic,runoff,50,45,illustrative
+DN-05,Bengaluru Urban,R05,Jayanagar,Manhole,2,12.929,77.582,fabric,runoff,50,45,illustrative
+DN-06,Bengaluru Urban,R01,Bellandur,Outfall,5,12.933,77.683,timber,runoff,50,45,illustrative
+DN-07,Bengaluru Urban,R01,HSR Layout,Tunnel sump,3,12.909,77.642,tyre,runoff,50,45,illustrative
+DN-08,Bengaluru Urban,R03,Whitefield,Outfall,5,12.969,77.754,leaves,runoff,50,45,illustrative
+DN-09,Bengaluru Urban,R02,Yelahanka,Road culvert,1,13.101,77.595,tyre,runoff,50,45,illustrative
+DN-10,Bengaluru Urban,R02,Jakkur,Manhole,2,13.077,77.607,leaves,runoff,50,45,illustrative
+DN-11,Bengaluru Urban,R02,Nagavara,Trunk drain,4,13.046,77.625,timber,runoff,50,45,illustrative
+DN-12,Bengaluru Urban,R02,Hennur,Outfall,5,13.034,77.648,plastic,runoff,50,45,illustrative
+DN-13,Bengaluru Urban,R03,Domlur,Manhole,2,12.959,77.64,fabric,runoff,50,45,illustrative
+DN-14,Bengaluru Urban,R03,Marathahalli,Tunnel sump,3,12.96,77.699,silt,runoff,50,45,illustrative
+DN-15,Bengaluru Urban,R03,Brookefield,Trunk drain,4,12.973,77.715,plastic,runoff,50,45,illustrative
+DN-16,Bengaluru Urban,R04,Vasanth Nagar,Road culvert,1,12.99,77.589,leaves,runoff,50,45,illustrative
+DN-17,Bengaluru Urban,R04,Shivajinagar,Manhole,2,12.985,77.607,plastic,runoff,50,45,illustrative
+DN-18,Bengaluru Urban,R04,Ulsoor,Tunnel sump,3,12.983,77.623,tyre,runoff,50,45,illustrative
+DN-19,Bengaluru Urban,R04,Richmond Town,Trunk drain,4,12.967,77.599,rubble,runoff,50,45,illustrative
+DN-20,Bengaluru Urban,R04,Shantinagar,Outfall,5,12.954,77.593,fabric,runoff,50,45,illustrative
+DN-21,Bengaluru Urban,R05,Basavanagudi,Road culvert,1,12.942,77.568,tyre,runoff,50,45,illustrative
+DN-22,Bengaluru Urban,R05,JP Nagar,Tunnel sump,3,12.906,77.588,rubble,runoff,50,45,illustrative
+DN-23,Bengaluru Urban,R05,BTM Layout,Trunk drain,4,12.916,77.612,silt,runoff,50,45,illustrative
+DN-24,Bengaluru Urban,R05,Bannerghatta Road,Outfall,5,12.996,77.564,timber,runoff,50,45,illustrative
+DN-25,Bengaluru Urban,R06,Rajajinagar,Manhole,2,13.01,77.555,silt,runoff,50,45,illustrative
+DN-26,Bengaluru Urban,R01,Adugodi,Road culvert,1,12.946,77.609,rubble,runoff,50,45,illustrative
+DN-27,Bengaluru Urban,R01,Agara,Trunk drain,4,12.924,77.655,fabric,runoff,50,45,illustrative
+DN-28,Bengaluru Urban,R06,Vijayanagar,Tunnel sump,3,12.978,77.523,fabric,runoff,50,45,illustrative
+DN-29,Bengaluru Urban,R06,Nagarbhavi,Trunk drain,4,12.961,77.509,timber,runoff,50,45,illustrative
+DN-30,Bengaluru Urban,R06,Kengeri,Outfall,5,12.917,77.473,leaves,runoff,50,45,illustrative
+DN-31,Bagalkote,R07,Road culvert,Road culvert,1,16.19159,75.67967,plastic,runoff,50,45,illustrative
+DN-32,Bagalkote,R07,Manhole,Manhole,2,16.18076,75.69031,silt,runoff,50,45,illustrative
+DN-33,Bagalkote,R07,Tunnel sump,Tunnel sump,3,16.18627,75.70076,fabric,runoff,50,45,illustrative
+DN-34,Bagalkote,R07,Trunk drain,Trunk drain,4,16.17259,75.71045,tyre,runoff,50,45,illustrative
+DN-35,Bagalkote,R07,Outfall,Outfall,5,16.16822,75.72052,timber,runoff,50,45,illustrative
+DN-36,Ballari,R08,Road culvert,Road culvert,1,15.15159,76.89967,rubble,runoff,50,45,illustrative
+DN-37,Ballari,R08,Manhole,Manhole,2,15.14076,76.91031,plastic,runoff,50,45,illustrative
+DN-38,Ballari,R08,Tunnel sump,Tunnel sump,3,15.14627,76.92076,tyre,runoff,50,45,illustrative
+DN-39,Ballari,R08,Trunk drain,Trunk drain,4,15.13259,76.93045,timber,runoff,50,45,illustrative
+DN-40,Ballari,R08,Outfall,Outfall,5,15.12822,76.94052,silt,runoff,50,45,illustrative
+DN-41,Belagavi,R09,Road culvert,Road culvert,1,15.86159,74.47967,tyre,runoff,50,45,illustrative
+DN-42,Belagavi,R09,Manhole,Manhole,2,15.85076,74.49031,fabric,runoff,50,45,illustrative
+DN-43,Belagavi,R09,Tunnel sump,Tunnel sump,3,15.85627,74.50076,rubble,runoff,50,45,illustrative
+DN-44,Belagavi,R09,Trunk drain,Trunk drain,4,15.84259,74.51045,leaves,runoff,50,45,illustrative
+DN-45,Belagavi,R09,Outfall,Outfall,5,15.83822,74.52052,plastic,runoff,50,45,illustrative
+DN-46,Bengaluru Rural,R10,Road culvert,Road culvert,1,13.26159,77.68967,timber,runoff,50,45,illustrative
+DN-47,Bengaluru Rural,R10,Manhole,Manhole,2,13.25076,77.70031,rubble,runoff,50,45,illustrative
+DN-48,Bengaluru Rural,R10,Tunnel sump,Tunnel sump,3,13.25627,77.71076,silt,runoff,50,45,illustrative
+DN-49,Bengaluru Rural,R10,Trunk drain,Trunk drain,4,13.24259,77.72045,plastic,runoff,50,45,illustrative
+DN-50,Bengaluru Rural,R10,Outfall,Outfall,5,13.23822,77.73052,fabric,runoff,50,45,illustrative
+DN-51,Bengaluru South,R11,Road culvert,Road culvert,1,12.73159,77.25967,silt,runoff,50,45,illustrative
+DN-52,Bengaluru South,R11,Manhole,Manhole,2,12.72076,77.27031,leaves,runoff,50,45,illustrative
+DN-53,Bengaluru South,R11,Tunnel sump,Tunnel sump,3,12.72627,77.28076,plastic,runoff,50,45,illustrative
+DN-54,Bengaluru South,R11,Trunk drain,Trunk drain,4,12.71259,77.29045,rubble,runoff,50,45,illustrative
+DN-55,Bengaluru South,R11,Outfall,Outfall,5,12.70822,77.30052,timber,runoff,50,45,illustrative
+DN-56,Bidar,R12,Road culvert,Road culvert,1,17.92159,77.49967,tyre,runoff,50,45,illustrative
+DN-57,Bidar,R12,Manhole,Manhole,2,17.91076,77.51031,fabric,runoff,50,45,illustrative
+DN-58,Bidar,R12,Tunnel sump,Tunnel sump,3,17.91627,77.52076,rubble,runoff,50,45,illustrative
+DN-59,Bidar,R12,Trunk drain,Trunk drain,4,17.90259,77.53045,timber,runoff,50,45,illustrative
+DN-60,Bidar,R12,Outfall,Outfall,5,17.89822,77.54052,leaves,runoff,50,45,illustrative
+DN-61,Chamarajanagar,R13,Road culvert,Road culvert,1,11.94159,76.91967,rubble,runoff,50,45,illustrative
+DN-62,Chamarajanagar,R13,Manhole,Manhole,2,11.93076,76.93031,silt,runoff,50,45,illustrative
+DN-63,Chamarajanagar,R13,Tunnel sump,Tunnel sump,3,11.93627,76.94076,tyre,runoff,50,45,illustrative
+DN-64,Chamarajanagar,R13,Trunk drain,Trunk drain,4,11.92259,76.95045,leaves,runoff,50,45,illustrative
+DN-65,Chamarajanagar,R13,Outfall,Outfall,5,11.91822,76.96052,fabric,runoff,50,45,illustrative
+DN-66,Chikkaballapur,R14,Road culvert,Road culvert,1,13.44159,77.70967,silt,runoff,50,45,illustrative
+DN-67,Chikkaballapur,R14,Manhole,Manhole,2,13.43076,77.72031,plastic,runoff,50,45,illustrative
+DN-68,Chikkaballapur,R14,Tunnel sump,Tunnel sump,3,13.43627,77.73076,fabric,runoff,50,45,illustrative
+DN-69,Chikkaballapur,R14,Trunk drain,Trunk drain,4,13.42259,77.74045,rubble,runoff,50,45,illustrative
+DN-70,Chikkaballapur,R14,Outfall,Outfall,5,13.41822,77.75052,leaves,runoff,50,45,illustrative
+DN-71,Chikkamagaluru,R15,Road culvert,Road culvert,1,13.33159,75.74967,timber,runoff,50,45,illustrative
+DN-72,Chikkamagaluru,R15,Manhole,Manhole,2,13.32076,75.76031,leaves,runoff,50,45,illustrative
+DN-73,Chikkamagaluru,R15,Tunnel sump,Tunnel sump,3,13.32627,75.77076,plastic,runoff,50,45,illustrative
+DN-74,Chikkamagaluru,R15,Trunk drain,Trunk drain,4,13.31259,75.78045,tyre,runoff,50,45,illustrative
+DN-75,Chikkamagaluru,R15,Outfall,Outfall,5,13.30822,75.79052,silt,runoff,50,45,illustrative
+DN-76,Chitradurga,R16,Road culvert,Road culvert,1,14.24159,76.37967,tyre,runoff,50,45,illustrative
+DN-77,Chitradurga,R16,Manhole,Manhole,2,14.23076,76.39031,rubble,runoff,50,45,illustrative
+DN-78,Chitradurga,R16,Tunnel sump,Tunnel sump,3,14.23627,76.40076,silt,runoff,50,45,illustrative
+DN-79,Chitradurga,R16,Trunk drain,Trunk drain,4,14.22259,76.41045,leaves,runoff,50,45,illustrative
+DN-80,Chitradurga,R16,Outfall,Outfall,5,14.21822,76.42052,plastic,runoff,50,45,illustrative
+DN-81,Dakshina Kannada,R17,Road culvert,Road culvert,1,12.88159,74.83967,rubble,runoff,50,45,illustrative
+DN-82,Dakshina Kannada,R17,Manhole,Manhole,2,12.87076,74.85031,fabric,runoff,50,45,illustrative
+DN-83,Dakshina Kannada,R17,Tunnel sump,Tunnel sump,3,12.87627,74.86076,tyre,runoff,50,45,illustrative
+DN-84,Dakshina Kannada,R17,Trunk drain,Trunk drain,4,12.86259,74.87045,plastic,runoff,50,45,illustrative
+DN-85,Dakshina Kannada,R17,Outfall,Outfall,5,12.85822,74.88052,silt,runoff,50,45,illustrative
+DN-86,Davanagere,R18,Road culvert,Road culvert,1,14.47159,75.89967,plastic,runoff,50,45,illustrative
+DN-87,Davanagere,R18,Manhole,Manhole,2,14.46076,75.91031,leaves,runoff,50,45,illustrative
+DN-88,Davanagere,R18,Tunnel sump,Tunnel sump,3,14.46627,75.92076,rubble,runoff,50,45,illustrative
+DN-89,Davanagere,R18,Trunk drain,Trunk drain,4,14.45259,75.93045,timber,runoff,50,45,illustrative
+DN-90,Davanagere,R18,Outfall,Outfall,5,14.44822,75.94052,fabric,runoff,50,45,illustrative
+DN-91,Dharwad,R19,Road culvert,Road culvert,1,15.47159,74.98967,timber,runoff,50,45,illustrative
+DN-92,Dharwad,R19,Manhole,Manhole,2,15.46076,75.00031,silt,runoff,50,45,illustrative
+DN-93,Dharwad,R19,Tunnel sump,Tunnel sump,3,15.46627,75.01076,fabric,runoff,50,45,illustrative
+DN-94,Dharwad,R19,Trunk drain,Trunk drain,4,15.45259,75.02045,rubble,runoff,50,45,illustrative
+DN-95,Dharwad,R19,Outfall,Outfall,5,15.44822,75.03052,leaves,runoff,50,45,illustrative
+DN-96,Gadag,R20,Road culvert,Road culvert,1,15.44159,75.60967,silt,runoff,50,45,illustrative
+DN-97,Gadag,R20,Manhole,Manhole,2,15.43076,75.62031,rubble,runoff,50,45,illustrative
+DN-98,Gadag,R20,Tunnel sump,Tunnel sump,3,15.43627,75.63076,plastic,runoff,50,45,illustrative
+DN-99,Gadag,R20,Trunk drain,Trunk drain,4,15.42259,75.64045,tyre,runoff,50,45,illustrative
+DN-100,Gadag,R20,Outfall,Outfall,5,15.41822,75.65052,timber,runoff,50,45,illustrative
+DN-101,Hassan,R21,Road culvert,Road culvert,1,13.02159,76.07967,tyre,runoff,50,45,illustrative
+DN-102,Hassan,R21,Manhole,Manhole,2,13.01076,76.09031,fabric,runoff,50,45,illustrative
+DN-103,Hassan,R21,Tunnel sump,Tunnel sump,3,13.01627,76.10076,silt,runoff,50,45,illustrative
+DN-104,Hassan,R21,Trunk drain,Trunk drain,4,13.00259,76.11045,timber,runoff,50,45,illustrative
+DN-105,Hassan,R21,Outfall,Outfall,5,12.99822,76.12052,plastic,runoff,50,45,illustrative
+DN-106,Haveri,R22,Road culvert,Road culvert,1,14.81159,75.37967,timber,runoff,50,45,illustrative
+DN-107,Haveri,R22,Manhole,Manhole,2,14.80076,75.39031,rubble,runoff,50,45,illustrative
+DN-108,Haveri,R22,Tunnel sump,Tunnel sump,3,14.80627,75.40076,tyre,runoff,50,45,illustrative
+DN-109,Haveri,R22,Trunk drain,Trunk drain,4,14.79259,75.41045,plastic,runoff,50,45,illustrative
+DN-110,Haveri,R22,Outfall,Outfall,5,14.78822,75.42052,silt,runoff,50,45,illustrative
+DN-111,Kalaburagi,R23,Road culvert,Road culvert,1,17.34159,76.80967,plastic,runoff,50,45,illustrative
+DN-112,Kalaburagi,R23,Manhole,Manhole,2,17.33076,76.82031,silt,runoff,50,45,illustrative
+DN-113,Kalaburagi,R23,Tunnel sump,Tunnel sump,3,17.33627,76.83076,rubble,runoff,50,45,illustrative
+DN-114,Kalaburagi,R23,Trunk drain,Trunk drain,4,17.32259,76.84045,tyre,runoff,50,45,illustrative
+DN-115,Kalaburagi,R23,Outfall,Outfall,5,17.31822,76.85052,fabric,runoff,50,45,illustrative
+DN-116,Kodagu,R24,Road culvert,Road culvert,1,12.43159,75.71967,silt,runoff,50,45,illustrative
+DN-117,Kodagu,R24,Manhole,Manhole,2,12.42076,75.73031,plastic,runoff,50,45,illustrative
+DN-118,Kodagu,R24,Tunnel sump,Tunnel sump,3,12.42627,75.74076,fabric,runoff,50,45,illustrative
+DN-119,Kodagu,R24,Trunk drain,Trunk drain,4,12.41259,75.75045,leaves,runoff,50,45,illustrative
+DN-120,Kodagu,R24,Outfall,Outfall,5,12.40822,75.76052,timber,runoff,50,45,illustrative
+DN-121,Kolar,R25,Road culvert,Road culvert,1,13.15159,78.10967,rubble,runoff,50,45,illustrative
+DN-122,Kolar,R25,Manhole,Manhole,2,13.14076,78.12031,leaves,runoff,50,45,illustrative
+DN-123,Kolar,R25,Tunnel sump,Tunnel sump,3,13.14627,78.13076,silt,runoff,50,45,illustrative
+DN-124,Kolar,R25,Trunk drain,Trunk drain,4,13.13259,78.14045,timber,runoff,50,45,illustrative
+DN-125,Kolar,R25,Outfall,Outfall,5,13.12822,78.15052,plastic,runoff,50,45,illustrative
+DN-126,Koppal,R26,Road culvert,Road culvert,1,15.36159,76.12967,plastic,runoff,50,45,illustrative
+DN-127,Koppal,R26,Manhole,Manhole,2,15.35076,76.14031,fabric,runoff,50,45,illustrative
+DN-128,Koppal,R26,Tunnel sump,Tunnel sump,3,15.35627,76.15076,tyre,runoff,50,45,illustrative
+DN-129,Koppal,R26,Trunk drain,Trunk drain,4,15.34259,76.16045,rubble,runoff,50,45,illustrative
+DN-130,Koppal,R26,Outfall,Outfall,5,15.33822,76.17052,leaves,runoff,50,45,illustrative
+DN-131,Mandya,R27,Road culvert,Road culvert,1,12.53159,76.87967,timber,runoff,50,45,illustrative
+DN-132,Mandya,R27,Manhole,Manhole,2,12.52076,76.89031,leaves,runoff,50,45,illustrative
+DN-133,Mandya,R27,Tunnel sump,Tunnel sump,3,12.52627,76.90076,fabric,runoff,50,45,illustrative
+DN-134,Mandya,R27,Trunk drain,Trunk drain,4,12.51259,76.91045,plastic,runoff,50,45,illustrative
+DN-135,Mandya,R27,Outfall,Outfall,5,12.50822,76.92052,silt,runoff,50,45,illustrative
+DN-136,Mysuru,R28,Road culvert,Road culvert,1,12.32159,76.62967,rubble,runoff,50,45,illustrative
+DN-137,Mysuru,R28,Manhole,Manhole,2,12.31076,76.64031,plastic,runoff,50,45,illustrative
+DN-138,Mysuru,R28,Tunnel sump,Tunnel sump,3,12.31627,76.65076,silt,runoff,50,45,illustrative
+DN-139,Mysuru,R28,Trunk drain,Trunk drain,4,12.30259,76.66045,tyre,runoff,50,45,illustrative
+DN-140,Mysuru,R28,Outfall,Outfall,5,12.29822,76.67052,leaves,runoff,50,45,illustrative
+DN-141,Raichur,R29,Road culvert,Road culvert,1,16.22159,77.33967,tyre,runoff,50,45,illustrative
+DN-142,Raichur,R29,Manhole,Manhole,2,16.21076,77.35031,silt,runoff,50,45,illustrative
+DN-143,Raichur,R29,Tunnel sump,Tunnel sump,3,16.21627,77.36076,plastic,runoff,50,45,illustrative
+DN-144,Raichur,R29,Trunk drain,Trunk drain,4,16.20259,77.37045,rubble,runoff,50,45,illustrative
+DN-145,Raichur,R29,Outfall,Outfall,5,16.19822,77.38052,fabric,runoff,50,45,illustrative
+DN-146,Shivamogga,R30,Road culvert,Road culvert,1,13.94159,75.54967,silt,runoff,50,45,illustrative
+DN-147,Shivamogga,R30,Manhole,Manhole,2,13.93076,75.56031,plastic,runoff,50,45,illustrative
+DN-148,Shivamogga,R30,Tunnel sump,Tunnel sump,3,13.93627,75.57076,rubble,runoff,50,45,illustrative
+DN-149,Shivamogga,R30,Trunk drain,Trunk drain,4,13.92259,75.58045,leaves,runoff,50,45,illustrative
+DN-150,Shivamogga,R30,Outfall,Outfall,5,13.91822,75.59052,timber,runoff,50,45,illustrative
+DN-151,Tumakuru,R31,Road culvert,Road culvert,1,13.35159,77.07967,plastic,runoff,50,45,illustrative
+DN-152,Tumakuru,R31,Manhole,Manhole,2,13.34076,77.09031,rubble,runoff,50,45,illustrative
+DN-153,Tumakuru,R31,Tunnel sump,Tunnel sump,3,13.34627,77.10076,tyre,runoff,50,45,illustrative
+DN-154,Tumakuru,R31,Trunk drain,Trunk drain,4,13.33259,77.11045,timber,runoff,50,45,illustrative
+DN-155,Tumakuru,R31,Outfall,Outfall,5,13.32822,77.12052,fabric,runoff,50,45,illustrative
+DN-156,Udupi,R32,Road culvert,Road culvert,1,13.35159,74.72967,rubble,runoff,50,45,illustrative
+DN-157,Udupi,R32,Manhole,Manhole,2,13.34076,74.74031,silt,runoff,50,45,illustrative
+DN-158,Udupi,R32,Tunnel sump,Tunnel sump,3,13.34627,74.75076,fabric,runoff,50,45,illustrative
+DN-159,Udupi,R32,Trunk drain,Trunk drain,4,13.33259,74.76045,plastic,runoff,50,45,illustrative
+DN-160,Udupi,R32,Outfall,Outfall,5,13.32822,74.77052,timber,runoff,50,45,illustrative
+DN-161,Uttara Kannada,R33,Road culvert,Road culvert,1,14.82159,74.10967,timber,runoff,50,45,illustrative
+DN-162,Uttara Kannada,R33,Manhole,Manhole,2,14.81076,74.12031,rubble,runoff,50,45,illustrative
+DN-163,Uttara Kannada,R33,Tunnel sump,Tunnel sump,3,14.81627,74.13076,plastic,runoff,50,45,illustrative
+DN-164,Uttara Kannada,R33,Trunk drain,Trunk drain,4,14.80259,74.14045,leaves,runoff,50,45,illustrative
+DN-165,Uttara Kannada,R33,Outfall,Outfall,5,14.79822,74.15052,silt,runoff,50,45,illustrative
+DN-166,Vijayanagara,R34,Road culvert,Road culvert,1,15.28159,76.36967,silt,runoff,50,45,illustrative
+DN-167,Vijayanagara,R34,Manhole,Manhole,2,15.27076,76.38031,fabric,runoff,50,45,illustrative
+DN-168,Vijayanagara,R34,Tunnel sump,Tunnel sump,3,15.27627,76.39076,rubble,runoff,50,45,illustrative
+DN-169,Vijayanagara,R34,Trunk drain,Trunk drain,4,15.26259,76.40045,tyre,runoff,50,45,illustrative
+DN-170,Vijayanagara,R34,Outfall,Outfall,5,15.25822,76.41052,plastic,runoff,50,45,illustrative
+DN-171,Vijayapura,R35,Road culvert,Road culvert,1,16.84159,75.68967,tyre,runoff,50,45,illustrative
+DN-172,Vijayapura,R35,Manhole,Manhole,2,16.83076,75.70031,plastic,runoff,50,45,illustrative
+DN-173,Vijayapura,R35,Tunnel sump,Tunnel sump,3,16.83627,75.71076,silt,runoff,50,45,illustrative
+DN-174,Vijayapura,R35,Trunk drain,Trunk drain,4,16.82259,75.72045,rubble,runoff,50,45,illustrative
+DN-175,Vijayapura,R35,Outfall,Outfall,5,16.81822,75.73052,leaves,runoff,50,45,illustrative
+DN-176,Yadgir,R36,Road culvert,Road culvert,1,16.78159,77.11967,silt,runoff,50,45,illustrative
+DN-177,Yadgir,R36,Manhole,Manhole,2,16.77076,77.13031,leaves,runoff,50,45,illustrative
+DN-178,Yadgir,R36,Tunnel sump,Tunnel sump,3,16.77627,77.14076,plastic,runoff,50,45,illustrative
+DN-179,Yadgir,R36,Trunk drain,Trunk drain,4,16.76259,77.15045,tyre,runoff,50,45,illustrative
+DN-180,Yadgir,R36,Outfall,Outfall,5,16.75822,77.16052,timber,runoff,50,45,illustrative

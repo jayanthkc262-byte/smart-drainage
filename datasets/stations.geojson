@@ -1,0 +1,3425 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "DN-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.591,
+          13.037
+        ]
+      },
+      "properties": {
+        "station_id": "DN-01",
+        "route_id": "R02",
+        "district": "Bengaluru Urban",
+        "location": "Hebbal",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.535,
+          13.029
+        ]
+      },
+      "properties": {
+        "station_id": "DN-02",
+        "route_id": "R06",
+        "district": "Bengaluru Urban",
+        "location": "Yeshwanthpur",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.641,
+          12.978
+        ]
+      },
+      "properties": {
+        "station_id": "DN-03",
+        "route_id": "R03",
+        "district": "Bengaluru Urban",
+        "location": "Indiranagar",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.623,
+          12.937
+        ]
+      },
+      "properties": {
+        "station_id": "DN-04",
+        "route_id": "R01",
+        "district": "Bengaluru Urban",
+        "location": "Koramangala",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.582,
+          12.929
+        ]
+      },
+      "properties": {
+        "station_id": "DN-05",
+        "route_id": "R05",
+        "district": "Bengaluru Urban",
+        "location": "Jayanagar",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.683,
+          12.933
+        ]
+      },
+      "properties": {
+        "station_id": "DN-06",
+        "route_id": "R01",
+        "district": "Bengaluru Urban",
+        "location": "Bellandur",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.642,
+          12.909
+        ]
+      },
+      "properties": {
+        "station_id": "DN-07",
+        "route_id": "R01",
+        "district": "Bengaluru Urban",
+        "location": "HSR Layout",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.754,
+          12.969
+        ]
+      },
+      "properties": {
+        "station_id": "DN-08",
+        "route_id": "R03",
+        "district": "Bengaluru Urban",
+        "location": "Whitefield",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.595,
+          13.101
+        ]
+      },
+      "properties": {
+        "station_id": "DN-09",
+        "route_id": "R02",
+        "district": "Bengaluru Urban",
+        "location": "Yelahanka",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.607,
+          13.077
+        ]
+      },
+      "properties": {
+        "station_id": "DN-10",
+        "route_id": "R02",
+        "district": "Bengaluru Urban",
+        "location": "Jakkur",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.625,
+          13.046
+        ]
+      },
+      "properties": {
+        "station_id": "DN-11",
+        "route_id": "R02",
+        "district": "Bengaluru Urban",
+        "location": "Nagavara",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.648,
+          13.034
+        ]
+      },
+      "properties": {
+        "station_id": "DN-12",
+        "route_id": "R02",
+        "district": "Bengaluru Urban",
+        "location": "Hennur",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          12.959
+        ]
+      },
+      "properties": {
+        "station_id": "DN-13",
+        "route_id": "R03",
+        "district": "Bengaluru Urban",
+        "location": "Domlur",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.699,
+          12.96
+        ]
+      },
+      "properties": {
+        "station_id": "DN-14",
+        "route_id": "R03",
+        "district": "Bengaluru Urban",
+        "location": "Marathahalli",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.715,
+          12.973
+        ]
+      },
+      "properties": {
+        "station_id": "DN-15",
+        "route_id": "R03",
+        "district": "Bengaluru Urban",
+        "location": "Brookefield",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.589,
+          12.99
+        ]
+      },
+      "properties": {
+        "station_id": "DN-16",
+        "route_id": "R04",
+        "district": "Bengaluru Urban",
+        "location": "Vasanth Nagar",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.607,
+          12.985
+        ]
+      },
+      "properties": {
+        "station_id": "DN-17",
+        "route_id": "R04",
+        "district": "Bengaluru Urban",
+        "location": "Shivajinagar",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.623,
+          12.983
+        ]
+      },
+      "properties": {
+        "station_id": "DN-18",
+        "route_id": "R04",
+        "district": "Bengaluru Urban",
+        "location": "Ulsoor",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.599,
+          12.967
+        ]
+      },
+      "properties": {
+        "station_id": "DN-19",
+        "route_id": "R04",
+        "district": "Bengaluru Urban",
+        "location": "Richmond Town",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.593,
+          12.954
+        ]
+      },
+      "properties": {
+        "station_id": "DN-20",
+        "route_id": "R04",
+        "district": "Bengaluru Urban",
+        "location": "Shantinagar",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.568,
+          12.942
+        ]
+      },
+      "properties": {
+        "station_id": "DN-21",
+        "route_id": "R05",
+        "district": "Bengaluru Urban",
+        "location": "Basavanagudi",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.588,
+          12.906
+        ]
+      },
+      "properties": {
+        "station_id": "DN-22",
+        "route_id": "R05",
+        "district": "Bengaluru Urban",
+        "location": "JP Nagar",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.612,
+          12.916
+        ]
+      },
+      "properties": {
+        "station_id": "DN-23",
+        "route_id": "R05",
+        "district": "Bengaluru Urban",
+        "location": "BTM Layout",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.564,
+          12.996
+        ]
+      },
+      "properties": {
+        "station_id": "DN-24",
+        "route_id": "R05",
+        "district": "Bengaluru Urban",
+        "location": "Bannerghatta Road",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.555,
+          13.01
+        ]
+      },
+      "properties": {
+        "station_id": "DN-25",
+        "route_id": "R06",
+        "district": "Bengaluru Urban",
+        "location": "Rajajinagar",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.609,
+          12.946
+        ]
+      },
+      "properties": {
+        "station_id": "DN-26",
+        "route_id": "R01",
+        "district": "Bengaluru Urban",
+        "location": "Adugodi",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.655,
+          12.924
+        ]
+      },
+      "properties": {
+        "station_id": "DN-27",
+        "route_id": "R01",
+        "district": "Bengaluru Urban",
+        "location": "Agara",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.523,
+          12.978
+        ]
+      },
+      "properties": {
+        "station_id": "DN-28",
+        "route_id": "R06",
+        "district": "Bengaluru Urban",
+        "location": "Vijayanagar",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.509,
+          12.961
+        ]
+      },
+      "properties": {
+        "station_id": "DN-29",
+        "route_id": "R06",
+        "district": "Bengaluru Urban",
+        "location": "Nagarbhavi",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.473,
+          12.917
+        ]
+      },
+      "properties": {
+        "station_id": "DN-30",
+        "route_id": "R06",
+        "district": "Bengaluru Urban",
+        "location": "Kengeri",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.67967,
+          16.19159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-31",
+        "route_id": "R07",
+        "district": "Bagalkote",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.69031,
+          16.18076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-32",
+        "route_id": "R07",
+        "district": "Bagalkote",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.70076,
+          16.18627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-33",
+        "route_id": "R07",
+        "district": "Bagalkote",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.71045,
+          16.17259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-34",
+        "route_id": "R07",
+        "district": "Bagalkote",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.72052,
+          16.16822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-35",
+        "route_id": "R07",
+        "district": "Bagalkote",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.89967,
+          15.15159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-36",
+        "route_id": "R08",
+        "district": "Ballari",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91031,
+          15.14076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-37",
+        "route_id": "R08",
+        "district": "Ballari",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.92076,
+          15.14627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-38",
+        "route_id": "R08",
+        "district": "Ballari",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93045,
+          15.13259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-39",
+        "route_id": "R08",
+        "district": "Ballari",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94052,
+          15.12822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-40",
+        "route_id": "R08",
+        "district": "Ballari",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.47967,
+          15.86159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-41",
+        "route_id": "R09",
+        "district": "Belagavi",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.49031,
+          15.85076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-42",
+        "route_id": "R09",
+        "district": "Belagavi",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.50076,
+          15.85627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-43",
+        "route_id": "R09",
+        "district": "Belagavi",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.51045,
+          15.84259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-44",
+        "route_id": "R09",
+        "district": "Belagavi",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.52052,
+          15.83822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-45",
+        "route_id": "R09",
+        "district": "Belagavi",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68967,
+          13.26159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-46",
+        "route_id": "R10",
+        "district": "Bengaluru Rural",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.70031,
+          13.25076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-47",
+        "route_id": "R10",
+        "district": "Bengaluru Rural",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.71076,
+          13.25627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-48",
+        "route_id": "R10",
+        "district": "Bengaluru Rural",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72045,
+          13.24259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-49",
+        "route_id": "R10",
+        "district": "Bengaluru Rural",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.73052,
+          13.23822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-50",
+        "route_id": "R10",
+        "district": "Bengaluru Rural",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.25967,
+          12.73159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-51",
+        "route_id": "R11",
+        "district": "Bengaluru South",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-52",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.27031,
+          12.72076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-52",
+        "route_id": "R11",
+        "district": "Bengaluru South",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.28076,
+          12.72627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-53",
+        "route_id": "R11",
+        "district": "Bengaluru South",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.29045,
+          12.71259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-54",
+        "route_id": "R11",
+        "district": "Bengaluru South",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.30052,
+          12.70822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-55",
+        "route_id": "R11",
+        "district": "Bengaluru South",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.49967,
+          17.92159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-56",
+        "route_id": "R12",
+        "district": "Bidar",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.51031,
+          17.91076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-57",
+        "route_id": "R12",
+        "district": "Bidar",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52076,
+          17.91627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-58",
+        "route_id": "R12",
+        "district": "Bidar",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.53045,
+          17.90259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-59",
+        "route_id": "R12",
+        "district": "Bidar",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54052,
+          17.89822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-60",
+        "route_id": "R12",
+        "district": "Bidar",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91967,
+          11.94159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-61",
+        "route_id": "R13",
+        "district": "Chamarajanagar",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93031,
+          11.93076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-62",
+        "route_id": "R13",
+        "district": "Chamarajanagar",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94076,
+          11.93627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-63",
+        "route_id": "R13",
+        "district": "Chamarajanagar",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95045,
+          11.92259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-64",
+        "route_id": "R13",
+        "district": "Chamarajanagar",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-65",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96052,
+          11.91822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-65",
+        "route_id": "R13",
+        "district": "Chamarajanagar",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.70967,
+          13.44159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-66",
+        "route_id": "R14",
+        "district": "Chikkaballapur",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72031,
+          13.43076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-67",
+        "route_id": "R14",
+        "district": "Chikkaballapur",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-68",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.73076,
+          13.43627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-68",
+        "route_id": "R14",
+        "district": "Chikkaballapur",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74045,
+          13.42259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-69",
+        "route_id": "R14",
+        "district": "Chikkaballapur",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-70",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.75052,
+          13.41822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-70",
+        "route_id": "R14",
+        "district": "Chikkaballapur",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.74967,
+          13.33159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-71",
+        "route_id": "R15",
+        "district": "Chikkamagaluru",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.76031,
+          13.32076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-72",
+        "route_id": "R15",
+        "district": "Chikkamagaluru",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.77076,
+          13.32627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-73",
+        "route_id": "R15",
+        "district": "Chikkamagaluru",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-74",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.78045,
+          13.31259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-74",
+        "route_id": "R15",
+        "district": "Chikkamagaluru",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.79052,
+          13.30822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-75",
+        "route_id": "R15",
+        "district": "Chikkamagaluru",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.37967,
+          14.24159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-76",
+        "route_id": "R16",
+        "district": "Chitradurga",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-77",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.39031,
+          14.23076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-77",
+        "route_id": "R16",
+        "district": "Chitradurga",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.40076,
+          14.23627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-78",
+        "route_id": "R16",
+        "district": "Chitradurga",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.41045,
+          14.22259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-79",
+        "route_id": "R16",
+        "district": "Chitradurga",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-80",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.42052,
+          14.21822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-80",
+        "route_id": "R16",
+        "district": "Chitradurga",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.83967,
+          12.88159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-81",
+        "route_id": "R17",
+        "district": "Dakshina Kannada",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.85031,
+          12.87076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-82",
+        "route_id": "R17",
+        "district": "Dakshina Kannada",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.86076,
+          12.87627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-83",
+        "route_id": "R17",
+        "district": "Dakshina Kannada",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.87045,
+          12.86259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-84",
+        "route_id": "R17",
+        "district": "Dakshina Kannada",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.88052,
+          12.85822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-85",
+        "route_id": "R17",
+        "district": "Dakshina Kannada",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-86",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.89967,
+          14.47159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-86",
+        "route_id": "R18",
+        "district": "Davanagere",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.91031,
+          14.46076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-87",
+        "route_id": "R18",
+        "district": "Davanagere",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-88",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.92076,
+          14.46627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-88",
+        "route_id": "R18",
+        "district": "Davanagere",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.93045,
+          14.45259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-89",
+        "route_id": "R18",
+        "district": "Davanagere",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.94052,
+          14.44822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-90",
+        "route_id": "R18",
+        "district": "Davanagere",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.98967,
+          15.47159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-91",
+        "route_id": "R19",
+        "district": "Dharwad",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.00031,
+          15.46076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-92",
+        "route_id": "R19",
+        "district": "Dharwad",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-93",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.01076,
+          15.46627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-93",
+        "route_id": "R19",
+        "district": "Dharwad",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-94",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.02045,
+          15.45259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-94",
+        "route_id": "R19",
+        "district": "Dharwad",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-95",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.03052,
+          15.44822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-95",
+        "route_id": "R19",
+        "district": "Dharwad",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.60967,
+          15.44159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-96",
+        "route_id": "R20",
+        "district": "Gadag",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-97",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.62031,
+          15.43076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-97",
+        "route_id": "R20",
+        "district": "Gadag",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-98",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.63076,
+          15.43627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-98",
+        "route_id": "R20",
+        "district": "Gadag",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.64045,
+          15.42259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-99",
+        "route_id": "R20",
+        "district": "Gadag",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.65052,
+          15.41822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-100",
+        "route_id": "R20",
+        "district": "Gadag",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.07967,
+          13.02159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-101",
+        "route_id": "R21",
+        "district": "Hassan",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.09031,
+          13.01076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-102",
+        "route_id": "R21",
+        "district": "Hassan",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.10076,
+          13.01627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-103",
+        "route_id": "R21",
+        "district": "Hassan",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.11045,
+          13.00259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-104",
+        "route_id": "R21",
+        "district": "Hassan",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.12052,
+          12.99822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-105",
+        "route_id": "R21",
+        "district": "Hassan",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.37967,
+          14.81159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-106",
+        "route_id": "R22",
+        "district": "Haveri",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.39031,
+          14.80076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-107",
+        "route_id": "R22",
+        "district": "Haveri",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.40076,
+          14.80627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-108",
+        "route_id": "R22",
+        "district": "Haveri",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.41045,
+          14.79259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-109",
+        "route_id": "R22",
+        "district": "Haveri",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.42052,
+          14.78822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-110",
+        "route_id": "R22",
+        "district": "Haveri",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.80967,
+          17.34159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-111",
+        "route_id": "R23",
+        "district": "Kalaburagi",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.82031,
+          17.33076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-112",
+        "route_id": "R23",
+        "district": "Kalaburagi",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.83076,
+          17.33627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-113",
+        "route_id": "R23",
+        "district": "Kalaburagi",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-114",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.84045,
+          17.32259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-114",
+        "route_id": "R23",
+        "district": "Kalaburagi",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-115",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.85052,
+          17.31822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-115",
+        "route_id": "R23",
+        "district": "Kalaburagi",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.71967,
+          12.43159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-116",
+        "route_id": "R24",
+        "district": "Kodagu",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.73031,
+          12.42076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-117",
+        "route_id": "R24",
+        "district": "Kodagu",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.74076,
+          12.42627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-118",
+        "route_id": "R24",
+        "district": "Kodagu",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.75045,
+          12.41259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-119",
+        "route_id": "R24",
+        "district": "Kodagu",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.76052,
+          12.40822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-120",
+        "route_id": "R24",
+        "district": "Kodagu",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.10967,
+          13.15159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-121",
+        "route_id": "R25",
+        "district": "Kolar",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-122",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.12031,
+          13.14076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-122",
+        "route_id": "R25",
+        "district": "Kolar",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-123",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.13076,
+          13.14627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-123",
+        "route_id": "R25",
+        "district": "Kolar",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.14045,
+          13.13259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-124",
+        "route_id": "R25",
+        "district": "Kolar",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-125",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.15052,
+          13.12822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-125",
+        "route_id": "R25",
+        "district": "Kolar",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.12967,
+          15.36159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-126",
+        "route_id": "R26",
+        "district": "Koppal",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-127",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.14031,
+          15.35076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-127",
+        "route_id": "R26",
+        "district": "Koppal",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-128",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.15076,
+          15.35627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-128",
+        "route_id": "R26",
+        "district": "Koppal",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.16045,
+          15.34259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-129",
+        "route_id": "R26",
+        "district": "Koppal",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-130",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.17052,
+          15.33822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-130",
+        "route_id": "R26",
+        "district": "Koppal",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.87967,
+          12.53159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-131",
+        "route_id": "R27",
+        "district": "Mandya",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.89031,
+          12.52076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-132",
+        "route_id": "R27",
+        "district": "Mandya",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.90076,
+          12.52627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-133",
+        "route_id": "R27",
+        "district": "Mandya",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91045,
+          12.51259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-134",
+        "route_id": "R27",
+        "district": "Mandya",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.92052,
+          12.50822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-135",
+        "route_id": "R27",
+        "district": "Mandya",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.62967,
+          12.32159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-136",
+        "route_id": "R28",
+        "district": "Mysuru",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.64031,
+          12.31076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-137",
+        "route_id": "R28",
+        "district": "Mysuru",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.65076,
+          12.31627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-138",
+        "route_id": "R28",
+        "district": "Mysuru",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.66045,
+          12.30259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-139",
+        "route_id": "R28",
+        "district": "Mysuru",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.67052,
+          12.29822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-140",
+        "route_id": "R28",
+        "district": "Mysuru",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.33967,
+          16.22159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-141",
+        "route_id": "R29",
+        "district": "Raichur",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.35031,
+          16.21076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-142",
+        "route_id": "R29",
+        "district": "Raichur",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.36076,
+          16.21627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-143",
+        "route_id": "R29",
+        "district": "Raichur",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.37045,
+          16.20259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-144",
+        "route_id": "R29",
+        "district": "Raichur",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.38052,
+          16.19822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-145",
+        "route_id": "R29",
+        "district": "Raichur",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.54967,
+          13.94159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-146",
+        "route_id": "R30",
+        "district": "Shivamogga",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.56031,
+          13.93076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-147",
+        "route_id": "R30",
+        "district": "Shivamogga",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.57076,
+          13.93627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-148",
+        "route_id": "R30",
+        "district": "Shivamogga",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-149",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.58045,
+          13.92259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-149",
+        "route_id": "R30",
+        "district": "Shivamogga",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.59052,
+          13.91822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-150",
+        "route_id": "R30",
+        "district": "Shivamogga",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.07967,
+          13.35159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-151",
+        "route_id": "R31",
+        "district": "Tumakuru",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.09031,
+          13.34076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-152",
+        "route_id": "R31",
+        "district": "Tumakuru",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.10076,
+          13.34627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-153",
+        "route_id": "R31",
+        "district": "Tumakuru",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.11045,
+          13.33259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-154",
+        "route_id": "R31",
+        "district": "Tumakuru",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.12052,
+          13.32822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-155",
+        "route_id": "R31",
+        "district": "Tumakuru",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.72967,
+          13.35159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-156",
+        "route_id": "R32",
+        "district": "Udupi",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.74031,
+          13.34076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-157",
+        "route_id": "R32",
+        "district": "Udupi",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.75076,
+          13.34627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-158",
+        "route_id": "R32",
+        "district": "Udupi",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.76045,
+          13.33259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-159",
+        "route_id": "R32",
+        "district": "Udupi",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.77052,
+          13.32822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-160",
+        "route_id": "R32",
+        "district": "Udupi",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.10967,
+          14.82159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-161",
+        "route_id": "R33",
+        "district": "Uttara Kannada",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.12031,
+          14.81076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-162",
+        "route_id": "R33",
+        "district": "Uttara Kannada",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.13076,
+          14.81627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-163",
+        "route_id": "R33",
+        "district": "Uttara Kannada",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.14045,
+          14.80259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-164",
+        "route_id": "R33",
+        "district": "Uttara Kannada",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.15052,
+          14.79822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-165",
+        "route_id": "R33",
+        "district": "Uttara Kannada",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.36967,
+          15.28159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-166",
+        "route_id": "R34",
+        "district": "Vijayanagara",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.38031,
+          15.27076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-167",
+        "route_id": "R34",
+        "district": "Vijayanagara",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-168",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.39076,
+          15.27627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-168",
+        "route_id": "R34",
+        "district": "Vijayanagara",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-169",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.40045,
+          15.26259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-169",
+        "route_id": "R34",
+        "district": "Vijayanagara",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-170",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.41052,
+          15.25822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-170",
+        "route_id": "R34",
+        "district": "Vijayanagara",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-171",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.68967,
+          16.84159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-171",
+        "route_id": "R35",
+        "district": "Vijayapura",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-172",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.70031,
+          16.83076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-172",
+        "route_id": "R35",
+        "district": "Vijayapura",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.71076,
+          16.83627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-173",
+        "route_id": "R35",
+        "district": "Vijayapura",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.72045,
+          16.82259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-174",
+        "route_id": "R35",
+        "district": "Vijayapura",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.73052,
+          16.81822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-175",
+        "route_id": "R35",
+        "district": "Vijayapura",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.11967,
+          16.78159
+        ]
+      },
+      "properties": {
+        "station_id": "DN-176",
+        "route_id": "R36",
+        "district": "Yadgir",
+        "location": "Road culvert",
+        "asset_type": "Road culvert",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.13031,
+          16.77076
+        ]
+      },
+      "properties": {
+        "station_id": "DN-177",
+        "route_id": "R36",
+        "district": "Yadgir",
+        "location": "Manhole",
+        "asset_type": "Manhole",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.14076,
+          16.77627
+        ]
+      },
+      "properties": {
+        "station_id": "DN-178",
+        "route_id": "R36",
+        "district": "Yadgir",
+        "location": "Tunnel sump",
+        "asset_type": "Tunnel sump",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-179",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.15045,
+          16.76259
+        ]
+      },
+      "properties": {
+        "station_id": "DN-179",
+        "route_id": "R36",
+        "district": "Yadgir",
+        "location": "Trunk drain",
+        "asset_type": "Trunk drain",
+        "provenance": "illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DN-180",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.16052,
+          16.75822
+        ]
+      },
+      "properties": {
+        "station_id": "DN-180",
+        "route_id": "R36",
+        "district": "Yadgir",
+        "location": "Outfall",
+        "asset_type": "Outfall",
+        "provenance": "illustrative"
+      }
+    }
+  ]
+}

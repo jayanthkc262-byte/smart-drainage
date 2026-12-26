@@ -1,0 +1,1327 @@
+station_id,elapsed_s,event_type,event_name,depth_cm,evidence
+DN-02,30,level,Maximum level reached,47.6,47.6 cm depth met the 45 cm limit.
+DN-09,30,level,Maximum level reached,47.8,47.8 cm depth met the 45 cm limit.
+DN-26,30,level,Maximum level reached,48.4,48.4 cm depth met the 45 cm limit.
+DN-76,30,level,Maximum level reached,50,50.0 cm depth met the 45 cm limit.
+DN-76,30,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-101,30,level,Maximum level reached,49.4,49.4 cm depth met the 45 cm limit.
+DN-02,31,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-09,31,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-26,31,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-56,31,level,Maximum level reached,47.8,47.8 cm depth met the 45 cm limit.
+DN-101,31,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-126,31,level,Maximum level reached,49.8,49.8 cm depth met the 45 cm limit.
+DN-131,31,level,Maximum level reached,49.1,49.1 cm depth met the 45 cm limit.
+DN-151,31,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-31,32,level,Maximum level reached,48.7,48.7 cm depth met the 45 cm limit.
+DN-56,32,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-106,32,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-126,32,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-131,32,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-151,32,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-31,33,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-51,33,level,Maximum level reached,47.1,47.1 cm depth met the 45 cm limit.
+DN-81,33,level,Maximum level reached,48.4,48.4 cm depth met the 45 cm limit.
+DN-106,33,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-156,33,level,Maximum level reached,47.7,47.7 cm depth met the 45 cm limit.
+DN-176,33,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-03,34,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-51,34,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-81,34,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-136,34,level,Maximum level reached,46.7,46.7 cm depth met the 45 cm limit.
+DN-156,34,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-161,34,level,Maximum level reached,50,50.0 cm depth met the 45 cm limit.
+DN-161,34,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-03,35,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-36,35,level,Maximum level reached,50,50.0 cm depth met the 45 cm limit.
+DN-36,35,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-41,35,level,Maximum level reached,47.5,47.5 cm depth met the 45 cm limit.
+DN-61,35,level,Maximum level reached,47.4,47.4 cm depth met the 45 cm limit.
+DN-86,35,level,Maximum level reached,48.7,48.7 cm depth met the 45 cm limit.
+DN-111,35,level,Maximum level reached,46.1,46.1 cm depth met the 45 cm limit.
+DN-136,35,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-176,35,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-02,36,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 23.3 cm, from 26.7 to 50.0 cm."
+DN-41,36,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-61,36,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-76,36,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 23.2 cm, from 26.8 to 50.0 cm."
+DN-86,36,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-91,36,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-101,36,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 22.2 cm, from 27.8 to 50.0 cm."
+DN-111,36,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-141,36,level,Maximum level reached,50,50.0 cm depth met the 45 cm limit.
+DN-141,36,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-66,37,level,Maximum level reached,46.8,46.8 cm depth met the 45 cm limit.
+DN-91,37,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-171,37,level,Maximum level reached,49.8,49.8 cm depth met the 45 cm limit.
+DN-09,38,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 17.6 cm, from 32.4 to 50.0 cm."
+DN-16,38,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-56,38,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 20.9 cm, from 29.1 to 50.0 cm."
+DN-71,38,level,Maximum level reached,50,50.0 cm depth met the 45 cm limit.
+DN-71,38,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-116,38,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-121,38,level,Maximum level reached,47.2,47.2 cm depth met the 45 cm limit.
+DN-126,38,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 17.7 cm, from 32.3 to 50.0 cm."
+DN-151,38,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 15.7 cm, from 34.3 to 50.0 cm."
+DN-171,38,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-16,39,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-21,39,level,Maximum level reached,47.8,47.8 cm depth met the 45 cm limit.
+DN-46,39,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-66,39,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-106,39,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 21.3 cm, from 28.7 to 50.0 cm."
+DN-116,39,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-121,39,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-131,39,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 14.6 cm, from 35.4 to 50.0 cm."
+DN-21,40,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-31,40,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 13.8 cm, from 36.2 to 50.0 cm."
+DN-46,40,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-166,40,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-146,41,level,Maximum level reached,46.9,46.9 cm depth met the 45 cm limit.
+DN-161,41,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 18.4 cm, from 31.6 to 50.0 cm."
+DN-41,42,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 21.4 cm, from 28.6 to 50.0 cm."
+DN-81,42,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 6.7 cm, from 43.3 to 50.0 cm."
+DN-86,42,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 16.7 cm, from 33.3 to 50.0 cm."
+DN-111,42,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 17.5 cm, from 32.5 to 50.0 cm."
+DN-141,42,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 23.7 cm, from 26.3 to 50.0 cm."
+DN-156,42,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 8.6 cm, from 41.4 to 50.0 cm."
+DN-166,42,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-91,43,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 19.7 cm, from 30.3 to 50.0 cm."
+DN-96,43,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-146,43,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-21,44,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 25.1 cm, from 24.9 to 50.0 cm."
+DN-36,44,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 5.9 cm, from 44.1 to 50.0 cm."
+DN-61,44,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 8.9 cm, from 41.1 to 50.0 cm."
+DN-96,44,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-171,44,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 22.1 cm, from 27.9 to 50.0 cm."
+DN-46,45,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 23.5 cm, from 26.5 to 50.0 cm."
+DN-71,45,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 19.0 cm, from 31.0 to 50.0 cm."
+DN-126,69,spill_ok,Overflow stopped,46.7,Freeboard restored.
+DN-151,69,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-126,70,level_ok,Level recovered,42,"42.0 cm, below the reset threshold."
+DN-151,70,level_ok,Level recovered,40.2,"40.2 cm, below the reset threshold."
+DN-02,71,spill_ok,Overflow stopped,44,Freeboard restored.
+DN-31,71,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-76,71,spill_ok,Overflow stopped,44.2,Freeboard restored.
+DN-101,71,spill_ok,Overflow stopped,44.3,Freeboard restored.
+DN-02,72,level_ok,Level recovered,39.7,"39.7 cm, below the reset threshold."
+DN-26,72,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-31,72,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-76,72,level_ok,Level recovered,39.7,"39.7 cm, below the reset threshold."
+DN-101,72,level_ok,Level recovered,40,"40.0 cm, below the reset threshold."
+DN-09,73,spill_ok,Overflow stopped,43.8,Freeboard restored.
+DN-56,73,spill_ok,Overflow stopped,44.1,Freeboard restored.
+DN-86,73,spill_ok,Overflow stopped,46,Freeboard restored.
+DN-106,73,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-111,73,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-131,73,spill_ok,Overflow stopped,44.7,Freeboard restored.
+DN-09,74,level_ok,Level recovered,39.3,"39.3 cm, below the reset threshold."
+DN-26,74,level_ok,Level recovered,39.8,"39.8 cm, below the reset threshold."
+DN-56,74,level_ok,Level recovered,39.7,"39.7 cm, below the reset threshold."
+DN-81,74,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-86,74,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-106,74,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-111,74,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-131,74,level_ok,Level recovered,40.7,"40.7 cm, below the reset threshold."
+DN-156,74,spill_ok,Overflow stopped,46.7,Freeboard restored.
+DN-51,75,spill_ok,Overflow stopped,46.7,Freeboard restored.
+DN-126,75,block_ok,Flow recovered,28.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-151,75,block_ok,Flow recovered,26.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-161,75,spill_ok,Overflow stopped,45.4,Freeboard restored.
+DN-176,75,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-03,76,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-16,76,spill_ok,Overflow stopped,42.4,Freeboard restored.
+DN-36,76,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-61,76,spill_ok,Overflow stopped,46.5,Freeboard restored.
+DN-81,76,level_ok,Level recovered,39,"39.0 cm, below the reset threshold."
+DN-156,76,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-161,76,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-02,77,block_ok,Flow recovered,26.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-16,77,level_ok,Level recovered,38.1,"38.1 cm, below the reset threshold."
+DN-31,77,block_ok,Flow recovered,26.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-41,77,spill_ok,Overflow stopped,44.8,Freeboard restored.
+DN-51,77,level_ok,Level recovered,40.8,"40.8 cm, below the reset threshold."
+DN-76,77,block_ok,Flow recovered,26.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-91,77,spill_ok,Overflow stopped,46,Freeboard restored.
+DN-101,77,block_ok,Flow recovered,27.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-136,77,spill_ok,Overflow stopped,44.7,Freeboard restored.
+DN-141,77,spill_ok,Overflow stopped,44.3,Freeboard restored.
+DN-176,77,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-03,78,level_ok,Level recovered,40.2,"40.2 cm, below the reset threshold."
+DN-36,78,level_ok,Level recovered,39.6,"39.6 cm, below the reset threshold."
+DN-41,78,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-61,78,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-136,78,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-141,78,level_ok,Level recovered,39.9,"39.9 cm, below the reset threshold."
+DN-09,79,block_ok,Flow recovered,25.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-21,79,spill_ok,Overflow stopped,45.1,Freeboard restored.
+DN-46,79,spill_ok,Overflow stopped,45.1,Freeboard restored.
+DN-56,79,block_ok,Flow recovered,26.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-71,79,spill_ok,Overflow stopped,45.4,Freeboard restored.
+DN-86,79,block_ok,Flow recovered,27.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-91,79,level_ok,Level recovered,38.3,"38.3 cm, below the reset threshold."
+DN-106,79,block_ok,Flow recovered,27.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-111,79,block_ok,Flow recovered,26.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-131,79,block_ok,Flow recovered,27.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-171,79,spill_ok,Overflow stopped,44.2,Freeboard restored.
+DN-21,80,level_ok,Level recovered,41,"41.0 cm, below the reset threshold."
+DN-46,80,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-66,80,spill_ok,Overflow stopped,46.8,Freeboard restored.
+DN-71,80,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-121,80,spill_ok,Overflow stopped,45.4,Freeboard restored.
+DN-171,80,level_ok,Level recovered,39.6,"39.6 cm, below the reset threshold."
+DN-81,81,block_ok,Flow recovered,25.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-116,81,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-156,81,block_ok,Flow recovered,26,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-161,81,block_ok,Flow recovered,27.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-166,81,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-66,82,level_ok,Level recovered,41.8,"41.8 cm, below the reset threshold."
+DN-121,82,level_ok,Level recovered,38.8,"38.8 cm, below the reset threshold."
+DN-36,83,block_ok,Flow recovered,27.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-41,83,block_ok,Flow recovered,26.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-61,83,block_ok,Flow recovered,26.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-96,83,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-116,83,level_ok,Level recovered,39.9,"39.9 cm, below the reset threshold."
+DN-141,83,block_ok,Flow recovered,25.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-146,83,spill_ok,Overflow stopped,44.9,Freeboard restored.
+DN-166,83,level_ok,Level recovered,40.8,"40.8 cm, below the reset threshold."
+DN-91,84,block_ok,Flow recovered,25,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-146,84,level_ok,Level recovered,41.8,"41.8 cm, below the reset threshold."
+DN-21,85,block_ok,Flow recovered,28.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-46,85,block_ok,Flow recovered,29.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-71,85,block_ok,Flow recovered,26.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-96,85,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-171,85,block_ok,Flow recovered,25.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-102,119,block,Possible blockage,39.1,"Flow ≤ 1 L/min for 10 s. Depth rose 16.8 cm, from 22.3 to 39.1 cm."
+DN-127,119,block,Possible blockage,40.5,"Flow ≤ 1 L/min for 10 s. Depth rose 16.6 cm, from 23.9 to 40.5 cm."
+DN-04,120,block,Possible blockage,40.4,"Flow ≤ 1 L/min for 10 s. Depth rose 15.2 cm, from 25.2 to 40.4 cm."
+DN-57,121,block,Possible blockage,38.1,"Flow ≤ 1 L/min for 10 s. Depth rose 15.6 cm, from 22.5 to 38.1 cm."
+DN-82,121,block,Possible blockage,39.1,"Flow ≤ 1 L/min for 10 s. Depth rose 16.1 cm, from 23.0 to 39.1 cm."
+DN-77,122,block,Possible blockage,40.4,"Flow ≤ 1 L/min for 10 s. Depth rose 14.7 cm, from 25.7 to 40.4 cm."
+DN-152,122,block,Possible blockage,38,"Flow ≤ 1 L/min for 10 s. Depth rose 15.4 cm, from 22.6 to 38.0 cm."
+DN-13,123,block,Possible blockage,40.2,"Flow ≤ 1 L/min for 10 s. Depth rose 17.5 cm, from 22.7 to 40.2 cm."
+DN-127,123,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-37,124,block,Possible blockage,38.8,"Flow ≤ 1 L/min for 10 s. Depth rose 15.7 cm, from 23.1 to 38.8 cm."
+DN-102,124,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-107,124,block,Possible blockage,43.4,"Flow ≤ 1 L/min for 10 s. Depth rose 16.8 cm, from 26.6 to 43.4 cm."
+DN-137,124,block,Possible blockage,37.1,"Flow ≤ 1 L/min for 10 s. Depth rose 15.5 cm, from 21.6 to 37.1 cm."
+DN-04,125,level,Maximum level reached,46.1,46.1 cm depth met the 45 cm limit.
+DN-42,125,block,Possible blockage,39,"Flow ≤ 1 L/min for 10 s. Depth rose 15.8 cm, from 23.2 to 39.0 cm."
+DN-52,125,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-52,125,block,Possible blockage,45.9,"Flow ≤ 1 L/min for 10 s. Depth rose 16.7 cm, from 29.2 to 45.9 cm."
+DN-167,125,block,Possible blockage,37.8,"Flow ≤ 1 L/min for 10 s. Depth rose 16.3 cm, from 21.5 to 37.8 cm."
+DN-177,125,block,Possible blockage,44,"Flow ≤ 1 L/min for 10 s. Depth rose 14.7 cm, from 29.3 to 44.0 cm."
+DN-17,126,block,Possible blockage,41.6,"Flow ≤ 1 L/min for 10 s. Depth rose 18.4 cm, from 23.2 to 41.6 cm."
+DN-67,126,block,Possible blockage,39.3,"Flow ≤ 1 L/min for 10 s. Depth rose 16.1 cm, from 23.2 to 39.3 cm."
+DN-77,126,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-82,126,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-107,126,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-117,126,block,Possible blockage,36.5,"Flow ≤ 1 L/min for 10 s. Depth rose 14.1 cm, from 22.4 to 36.5 cm."
+DN-162,126,block,Possible blockage,39.5,"Flow ≤ 1 L/min for 10 s. Depth rose 15.5 cm, from 24.0 to 39.5 cm."
+DN-177,126,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-05,127,block,Possible blockage,37.2,"Flow ≤ 1 L/min for 10 s. Depth rose 16.5 cm, from 20.7 to 37.2 cm."
+DN-10,127,block,Possible blockage,41.8,"Flow ≤ 1 L/min for 10 s. Depth rose 14.3 cm, from 27.5 to 41.8 cm."
+DN-13,127,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-57,127,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-132,127,block,Possible blockage,40.7,"Flow ≤ 1 L/min for 10 s. Depth rose 13.1 cm, from 27.6 to 40.7 cm."
+DN-152,127,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-127,128,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-147,128,block,Possible blockage,38.6,"Flow ≤ 1 L/min for 10 s. Depth rose 16.0 cm, from 22.6 to 38.6 cm."
+DN-172,128,block,Possible blockage,38.8,"Flow ≤ 1 L/min for 10 s. Depth rose 14.1 cm, from 24.7 to 38.8 cm."
+DN-04,129,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-17,129,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-87,129,block,Possible blockage,43.1,"Flow ≤ 1 L/min for 10 s. Depth rose 15.8 cm, from 27.3 to 43.1 cm."
+DN-102,129,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-10,130,level,Maximum level reached,46,46.0 cm depth met the 45 cm limit.
+DN-25,130,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-37,130,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-47,130,block,Possible blockage,39.3,"Flow ≤ 1 L/min for 10 s. Depth rose 15.2 cm, from 24.1 to 39.3 cm."
+DN-52,130,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-77,130,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-97,130,block,Possible blockage,38.4,"Flow ≤ 1 L/min for 10 s. Depth rose 14.2 cm, from 24.2 to 38.4 cm."
+DN-57,131,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-67,131,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-82,131,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-87,131,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-107,131,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-167,131,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-177,131,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-32,132,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-42,132,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-132,132,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-137,132,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-162,132,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-13,133,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-72,133,block,Possible blockage,42.2,"Flow ≤ 1 L/min for 10 s. Depth rose 13.8 cm, from 28.4 to 42.2 cm."
+DN-117,133,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-122,133,block,Possible blockage,40.9,"Flow ≤ 1 L/min for 10 s. Depth rose 16.0 cm, from 24.9 to 40.9 cm."
+DN-152,133,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-10,134,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-17,134,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-25,134,block,Possible blockage,49.1,"Flow ≤ 1 L/min for 10 s. Depth rose 11.6 cm, from 37.5 to 49.1 cm."
+DN-147,134,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-157,134,level,Maximum level reached,46.1,46.1 cm depth met the 45 cm limit.
+DN-172,134,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-05,135,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-25,135,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-37,135,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-112,135,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-157,135,block,Possible blockage,47.2,"Flow ≤ 1 L/min for 10 s. Depth rose 14.3 cm, from 32.9 to 47.2 cm."
+DN-32,136,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-32,136,block,Possible blockage,50,"Flow ≤ 1 L/min for 10 s. Depth rose 12.7 cm, from 37.3 to 50.0 cm."
+DN-47,136,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-67,136,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-72,136,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-87,136,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-132,136,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-167,136,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-42,137,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-62,137,block,Possible blockage,44.5,"Flow ≤ 1 L/min for 10 s. Depth rose 12.5 cm, from 32.0 to 44.5 cm."
+DN-97,137,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-117,137,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-122,137,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-137,137,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-162,137,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-62,138,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-112,138,block,Possible blockage,48,"Flow ≤ 1 L/min for 10 s. Depth rose 10.4 cm, from 37.6 to 48.0 cm."
+DN-142,138,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-147,138,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-157,138,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-92,139,block,Possible blockage,44.7,"Flow ≤ 1 L/min for 10 s. Depth rose 12.3 cm, from 32.4 to 44.7 cm."
+DN-172,139,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-05,140,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-72,140,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-92,140,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-142,140,block,Possible blockage,47.3,"Flow ≤ 1 L/min for 10 s. Depth rose 11.2 cm, from 36.1 to 47.3 cm."
+DN-47,141,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-112,141,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-97,142,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-122,142,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-62,143,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-142,143,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-92,145,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-04,151,spill_ok,Overflow stopped,46.6,Freeboard restored.
+DN-52,152,spill_ok,Overflow stopped,44,Freeboard restored.
+DN-177,152,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-04,153,level_ok,Level recovered,40.1,"40.1 cm, below the reset threshold."
+DN-52,153,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-102,153,spill_ok,Overflow stopped,44.9,Freeboard restored.
+DN-127,153,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-177,153,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-10,154,spill_ok,Overflow stopped,43.6,Freeboard restored.
+DN-102,154,level_ok,Level recovered,41.8,"41.8 cm, below the reset threshold."
+DN-132,154,spill_ok,Overflow stopped,43.6,Freeboard restored.
+DN-10,155,level_ok,Level recovered,40.6,"40.6 cm, below the reset threshold."
+DN-57,155,spill_ok,Overflow stopped,45.2,Freeboard restored.
+DN-77,155,spill_ok,Overflow stopped,45.2,Freeboard restored.
+DN-82,155,spill_ok,Overflow stopped,45.5,Freeboard restored.
+DN-127,155,level_ok,Level recovered,39.7,"39.7 cm, below the reset threshold."
+DN-132,155,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-137,155,spill_ok,Overflow stopped,46.5,Freeboard restored.
+DN-152,155,spill_ok,Overflow stopped,45.6,Freeboard restored.
+DN-37,156,spill_ok,Overflow stopped,43.6,Freeboard restored.
+DN-87,156,spill_ok,Overflow stopped,44,Freeboard restored.
+DN-13,157,spill_ok,Overflow stopped,45.1,Freeboard restored.
+DN-17,157,spill_ok,Overflow stopped,47,Freeboard restored.
+DN-37,157,level_ok,Level recovered,40.8,"40.8 cm, below the reset threshold."
+DN-57,157,level_ok,Level recovered,39.9,"39.9 cm, below the reset threshold."
+DN-77,157,level_ok,Level recovered,40,"40.0 cm, below the reset threshold."
+DN-82,157,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-87,157,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-107,157,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-117,157,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-137,157,level_ok,Level recovered,39.5,"39.5 cm, below the reset threshold."
+DN-152,157,level_ok,Level recovered,40.2,"40.2 cm, below the reset threshold."
+DN-04,158,block_ok,Flow recovered,31.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-13,158,level_ok,Level recovered,42,"42.0 cm, below the reset threshold."
+DN-25,158,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-52,158,block_ok,Flow recovered,32.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-67,158,spill_ok,Overflow stopped,43.9,Freeboard restored.
+DN-177,158,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-17,159,level_ok,Level recovered,40.6,"40.6 cm, below the reset threshold."
+DN-42,159,spill_ok,Overflow stopped,44.7,Freeboard restored.
+DN-67,159,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-102,159,block_ok,Flow recovered,32.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-107,159,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-117,159,level_ok,Level recovered,39.7,"39.7 cm, below the reset threshold."
+DN-147,159,spill_ok,Overflow stopped,46.8,Freeboard restored.
+DN-162,159,spill_ok,Overflow stopped,45.2,Freeboard restored.
+DN-167,159,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-172,159,spill_ok,Overflow stopped,46.6,Freeboard restored.
+DN-10,160,block_ok,Flow recovered,31.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-25,160,level_ok,Level recovered,40.9,"40.9 cm, below the reset threshold."
+DN-32,160,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-42,160,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-72,160,spill_ok,Overflow stopped,43.6,Freeboard restored.
+DN-122,160,spill_ok,Overflow stopped,44,Freeboard restored.
+DN-127,160,block_ok,Flow recovered,31,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-132,160,block_ok,Flow recovered,31.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-157,160,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-05,161,spill_ok,Overflow stopped,44.8,Freeboard restored.
+DN-72,161,level_ok,Level recovered,40.7,"40.7 cm, below the reset threshold."
+DN-122,161,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-147,161,level_ok,Level recovered,40.4,"40.4 cm, below the reset threshold."
+DN-162,161,level_ok,Level recovered,39.8,"39.8 cm, below the reset threshold."
+DN-167,161,level_ok,Level recovered,39.6,"39.6 cm, below the reset threshold."
+DN-172,161,level_ok,Level recovered,40.2,"40.2 cm, below the reset threshold."
+DN-05,162,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-32,162,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-37,162,block_ok,Flow recovered,31.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-57,162,block_ok,Flow recovered,32.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-62,162,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-77,162,block_ok,Flow recovered,31.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-82,162,block_ok,Flow recovered,32.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-87,162,block_ok,Flow recovered,31.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-112,162,spill_ok,Overflow stopped,45.4,Freeboard restored.
+DN-137,162,block_ok,Flow recovered,29.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-152,162,block_ok,Flow recovered,30.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-157,162,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-13,163,block_ok,Flow recovered,32.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-47,163,spill_ok,Overflow stopped,45.2,Freeboard restored.
+DN-92,163,spill_ok,Overflow stopped,47,Freeboard restored.
+DN-97,163,spill_ok,Overflow stopped,45.2,Freeboard restored.
+DN-17,164,block_ok,Flow recovered,31.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-62,164,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-67,164,block_ok,Flow recovered,32.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-107,164,block_ok,Flow recovered,31.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-112,164,level_ok,Level recovered,40.7,"40.7 cm, below the reset threshold."
+DN-117,164,block_ok,Flow recovered,30.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-142,164,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-25,165,block_ok,Flow recovered,31.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-42,165,block_ok,Flow recovered,31.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-47,165,level_ok,Level recovered,39.7,"39.7 cm, below the reset threshold."
+DN-97,165,level_ok,Level recovered,40,"40.0 cm, below the reset threshold."
+DN-72,166,block_ok,Flow recovered,31.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-92,166,level_ok,Level recovered,40.4,"40.4 cm, below the reset threshold."
+DN-122,166,block_ok,Flow recovered,32.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-142,166,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-147,166,block_ok,Flow recovered,31.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-162,166,block_ok,Flow recovered,30.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-167,166,block_ok,Flow recovered,31.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-172,166,block_ok,Flow recovered,30.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-05,167,block_ok,Flow recovered,31.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-32,167,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-157,167,block_ok,Flow recovered,32.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-62,169,block_ok,Flow recovered,30.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-112,169,block_ok,Flow recovered,31.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-47,170,block_ok,Flow recovered,29.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-97,170,block_ok,Flow recovered,30.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-92,171,block_ok,Flow recovered,31.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-142,171,block_ok,Flow recovered,31.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-07,200,block,Possible blockage,36,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 22.1 to 36.0 cm."
+DN-128,200,block,Possible blockage,38.6,"Flow ≤ 1 L/min for 10 s. Depth rose 15.5 cm, from 23.1 to 38.6 cm."
+DN-153,200,block,Possible blockage,37.5,"Flow ≤ 1 L/min for 10 s. Depth rose 14.5 cm, from 23.0 to 37.5 cm."
+DN-28,201,block,Possible blockage,39.9,"Flow ≤ 1 L/min for 10 s. Depth rose 14.7 cm, from 25.2 to 39.9 cm."
+DN-53,202,block,Possible blockage,36,"Flow ≤ 1 L/min for 10 s. Depth rose 14.3 cm, from 21.7 to 36.0 cm."
+DN-83,202,block,Possible blockage,38.4,"Flow ≤ 1 L/min for 10 s. Depth rose 16.0 cm, from 22.4 to 38.4 cm."
+DN-108,202,block,Possible blockage,39.6,"Flow ≤ 1 L/min for 10 s. Depth rose 15.8 cm, from 23.8 to 39.6 cm."
+DN-178,202,block,Possible blockage,40,"Flow ≤ 1 L/min for 10 s. Depth rose 15.5 cm, from 24.5 to 40.0 cm."
+DN-33,203,block,Possible blockage,42,"Flow ≤ 1 L/min for 10 s. Depth rose 15.4 cm, from 26.6 to 42.0 cm."
+DN-133,203,block,Possible blockage,37.4,"Flow ≤ 1 L/min for 10 s. Depth rose 14.0 cm, from 23.4 to 37.4 cm."
+DN-158,203,block,Possible blockage,38.8,"Flow ≤ 1 L/min for 10 s. Depth rose 14.8 cm, from 24.0 to 38.8 cm."
+DN-38,204,block,Possible blockage,35.9,"Flow ≤ 1 L/min for 10 s. Depth rose 14.7 cm, from 21.2 to 35.9 cm."
+DN-63,204,block,Possible blockage,36.6,"Flow ≤ 1 L/min for 10 s. Depth rose 13.6 cm, from 23.0 to 36.6 cm."
+DN-18,206,block,Possible blockage,36.7,"Flow ≤ 1 L/min for 10 s. Depth rose 14.5 cm, from 22.2 to 36.7 cm."
+DN-28,206,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-33,206,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-58,206,block,Possible blockage,37.1,"Flow ≤ 1 L/min for 10 s. Depth rose 12.6 cm, from 24.5 to 37.1 cm."
+DN-163,206,block,Possible blockage,39.4,"Flow ≤ 1 L/min for 10 s. Depth rose 14.3 cm, from 25.1 to 39.4 cm."
+DN-68,207,block,Possible blockage,38.2,"Flow ≤ 1 L/min for 10 s. Depth rose 14.9 cm, from 23.3 to 38.2 cm."
+DN-93,207,block,Possible blockage,40.6,"Flow ≤ 1 L/min for 10 s. Depth rose 14.8 cm, from 25.8 to 40.6 cm."
+DN-118,207,block,Possible blockage,36.7,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 22.8 to 36.7 cm."
+DN-128,207,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-178,207,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-83,208,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-88,208,block,Possible blockage,38.5,"Flow ≤ 1 L/min for 10 s. Depth rose 13.5 cm, from 25.0 to 38.5 cm."
+DN-108,208,level,Maximum level reached,45.9,45.9 cm depth met the 45 cm limit.
+DN-113,208,block,Possible blockage,41.4,"Flow ≤ 1 L/min for 10 s. Depth rose 13.8 cm, from 27.6 to 41.4 cm."
+DN-143,208,block,Possible blockage,39,"Flow ≤ 1 L/min for 10 s. Depth rose 13.8 cm, from 25.2 to 39.0 cm."
+DN-153,208,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-07,209,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-158,209,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-43,210,block,Possible blockage,40.8,"Flow ≤ 1 L/min for 10 s. Depth rose 13.4 cm, from 27.4 to 40.8 cm."
+DN-73,210,block,Possible blockage,38.6,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 24.7 to 38.6 cm."
+DN-98,210,block,Possible blockage,40.9,"Flow ≤ 1 L/min for 10 s. Depth rose 14.9 cm, from 26.0 to 40.9 cm."
+DN-168,210,block,Possible blockage,39.6,"Flow ≤ 1 L/min for 10 s. Depth rose 14.0 cm, from 25.6 to 39.6 cm."
+DN-33,211,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-53,211,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-93,211,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-133,211,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-22,212,block,Possible blockage,39.4,"Flow ≤ 1 L/min for 10 s. Depth rose 13.2 cm, from 26.2 to 39.4 cm."
+DN-28,212,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-113,212,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-128,212,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-148,212,block,Possible blockage,38.7,"Flow ≤ 1 L/min for 10 s. Depth rose 14.0 cm, from 24.7 to 38.7 cm."
+DN-163,212,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-178,212,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-58,213,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-63,213,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-108,213,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-38,214,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-68,214,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-83,214,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-103,214,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-143,214,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-07,215,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-18,215,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-43,215,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-78,215,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-88,215,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-98,215,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-153,215,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-73,216,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-78,216,block,Possible blockage,46.4,"Flow ≤ 1 L/min for 10 s. Depth rose 11.4 cm, from 35.0 to 46.4 cm."
+DN-103,216,block,Possible blockage,47.5,"Flow ≤ 1 L/min for 10 s. Depth rose 11.3 cm, from 36.2 to 47.5 cm."
+DN-118,216,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-158,216,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-168,216,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-53,217,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-93,217,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-133,217,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-163,217,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-01,218,block,Possible blockage,43.9,"Flow ≤ 1 L/min for 10 s. Depth rose 10.8 cm, from 33.1 to 43.9 cm."
+DN-113,218,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-148,218,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-14,219,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-22,219,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-58,219,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-103,219,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-143,219,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-01,220,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-14,220,block,Possible blockage,46.1,"Flow ≤ 1 L/min for 10 s. Depth rose 11.0 cm, from 35.1 to 46.1 cm."
+DN-18,220,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-38,220,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-63,220,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-68,220,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-78,220,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-138,220,block,Possible blockage,42.9,"Flow ≤ 1 L/min for 10 s. Depth rose 10.5 cm, from 32.4 to 42.9 cm."
+DN-43,221,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-88,221,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-98,221,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-73,222,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-118,222,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-168,222,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-123,223,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-138,223,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-14,224,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-48,224,block,Possible blockage,44.2,"Flow ≤ 1 L/min for 10 s. Depth rose 10.0 cm, from 34.2 to 44.2 cm."
+DN-123,224,block,Possible blockage,46,"Flow ≤ 1 L/min for 10 s. Depth rose 10.1 cm, from 35.9 to 46.0 cm."
+DN-148,224,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-173,224,block,Possible blockage,44.3,"Flow ≤ 1 L/min for 10 s. Depth rose 11.1 cm, from 33.2 to 44.3 cm."
+DN-22,225,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-48,225,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-173,225,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-01,226,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-123,229,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-138,230,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-48,231,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-173,232,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-53,234,spill_ok,Overflow stopped,43.7,Freeboard restored.
+DN-178,234,spill_ok,Overflow stopped,44.2,Freeboard restored.
+DN-07,235,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-28,235,spill_ok,Overflow stopped,45.6,Freeboard restored.
+DN-53,235,level_ok,Level recovered,41,"41.0 cm, below the reset threshold."
+DN-128,235,spill_ok,Overflow stopped,46.5,Freeboard restored.
+DN-153,235,spill_ok,Overflow stopped,46.3,Freeboard restored.
+DN-178,235,level_ok,Level recovered,41.7,"41.7 cm, below the reset threshold."
+DN-07,237,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-28,237,level_ok,Level recovered,40.4,"40.4 cm, below the reset threshold."
+DN-33,237,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-83,237,spill_ok,Overflow stopped,46.3,Freeboard restored.
+DN-108,237,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-128,237,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-133,237,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-153,237,level_ok,Level recovered,41,"41.0 cm, below the reset threshold."
+DN-158,237,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-163,238,spill_ok,Overflow stopped,44.2,Freeboard restored.
+DN-33,239,level_ok,Level recovered,40.9,"40.9 cm, below the reset threshold."
+DN-38,239,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-58,239,spill_ok,Overflow stopped,46,Freeboard restored.
+DN-63,239,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-83,239,level_ok,Level recovered,40.9,"40.9 cm, below the reset threshold."
+DN-108,239,level_ok,Level recovered,40.7,"40.7 cm, below the reset threshold."
+DN-133,239,level_ok,Level recovered,40.8,"40.8 cm, below the reset threshold."
+DN-158,239,level_ok,Level recovered,40.6,"40.6 cm, below the reset threshold."
+DN-163,239,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-53,240,block_ok,Flow recovered,32,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-78,240,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-103,240,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-143,240,spill_ok,Overflow stopped,44.2,Freeboard restored.
+DN-178,240,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-18,241,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-38,241,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-58,241,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-63,241,level_ok,Level recovered,40.9,"40.9 cm, below the reset threshold."
+DN-68,241,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-88,241,spill_ok,Overflow stopped,46,Freeboard restored.
+DN-93,241,spill_ok,Overflow stopped,45.7,Freeboard restored.
+DN-113,241,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-118,241,spill_ok,Overflow stopped,45.5,Freeboard restored.
+DN-143,241,level_ok,Level recovered,41.8,"41.8 cm, below the reset threshold."
+DN-01,242,spill_ok,Overflow stopped,46.2,Freeboard restored.
+DN-07,242,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-28,242,block_ok,Flow recovered,32.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-73,242,spill_ok,Overflow stopped,44.1,Freeboard restored.
+DN-78,242,level_ok,Level recovered,41.9,"41.9 cm, below the reset threshold."
+DN-98,242,spill_ok,Overflow stopped,44,Freeboard restored.
+DN-103,242,level_ok,Level recovered,41.8,"41.8 cm, below the reset threshold."
+DN-128,242,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-153,242,block_ok,Flow recovered,32.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-18,243,level_ok,Level recovered,40.6,"40.6 cm, below the reset threshold."
+DN-43,243,spill_ok,Overflow stopped,46.5,Freeboard restored.
+DN-68,243,level_ok,Level recovered,39.8,"39.8 cm, below the reset threshold."
+DN-73,243,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-88,243,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-93,243,level_ok,Level recovered,40.7,"40.7 cm, below the reset threshold."
+DN-98,243,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-113,243,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-118,243,level_ok,Level recovered,40.4,"40.4 cm, below the reset threshold."
+DN-168,243,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-01,244,level_ok,Level recovered,41.8,"41.8 cm, below the reset threshold."
+DN-14,244,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-33,244,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-83,244,block_ok,Flow recovered,32.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-108,244,block_ok,Flow recovered,32.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-133,244,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-138,244,spill_ok,Overflow stopped,46,Freeboard restored.
+DN-158,244,block_ok,Flow recovered,32.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-163,244,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-22,245,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-43,245,level_ok,Level recovered,42,"42.0 cm, below the reset threshold."
+DN-148,245,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-168,245,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-14,246,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-38,246,block_ok,Flow recovered,31.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-58,246,block_ok,Flow recovered,32.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-63,246,block_ok,Flow recovered,32.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-138,246,level_ok,Level recovered,41.7,"41.7 cm, below the reset threshold."
+DN-143,246,block_ok,Flow recovered,33.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-22,247,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-78,247,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-103,247,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-148,247,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-18,248,block_ok,Flow recovered,32.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-48,248,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-68,248,block_ok,Flow recovered,31.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-73,248,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-88,248,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-93,248,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-98,248,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-113,248,block_ok,Flow recovered,33.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-118,248,block_ok,Flow recovered,32.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-123,248,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-173,248,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-01,249,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-43,250,block_ok,Flow recovered,33.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-48,250,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-123,250,level_ok,Level recovered,41.7,"41.7 cm, below the reset threshold."
+DN-168,250,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-173,250,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-14,251,block_ok,Flow recovered,32.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-138,251,block_ok,Flow recovered,33.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-22,252,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-148,252,block_ok,Flow recovered,32.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-48,255,block_ok,Flow recovered,33.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-123,255,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-173,255,block_ok,Flow recovered,32.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-179,282,block,Possible blockage,37.2,"Flow ≤ 1 L/min for 10 s. Depth rose 14.2 cm, from 23.0 to 37.2 cm."
+DN-27,283,block,Possible blockage,38.4,"Flow ≤ 1 L/min for 10 s. Depth rose 13.6 cm, from 24.8 to 38.4 cm."
+DN-29,283,block,Possible blockage,37.6,"Flow ≤ 1 L/min for 10 s. Depth rose 13.1 cm, from 24.5 to 37.6 cm."
+DN-104,283,block,Possible blockage,40.4,"Flow ≤ 1 L/min for 10 s. Depth rose 13.3 cm, from 27.1 to 40.4 cm."
+DN-154,283,block,Possible blockage,36,"Flow ≤ 1 L/min for 10 s. Depth rose 12.8 cm, from 23.2 to 36.0 cm."
+DN-34,284,block,Possible blockage,38.1,"Flow ≤ 1 L/min for 10 s. Depth rose 14.4 cm, from 23.7 to 38.1 cm."
+DN-11,285,block,Possible blockage,40.2,"Flow ≤ 1 L/min for 10 s. Depth rose 13.7 cm, from 26.5 to 40.2 cm."
+DN-59,285,block,Possible blockage,37.4,"Flow ≤ 1 L/min for 10 s. Depth rose 13.3 cm, from 24.1 to 37.4 cm."
+DN-54,286,block,Possible blockage,37,"Flow ≤ 1 L/min for 10 s. Depth rose 12.2 cm, from 24.8 to 37.0 cm."
+DN-84,286,block,Possible blockage,38.1,"Flow ≤ 1 L/min for 10 s. Depth rose 13.3 cm, from 24.8 to 38.1 cm."
+DN-109,286,block,Possible blockage,38.7,"Flow ≤ 1 L/min for 10 s. Depth rose 13.0 cm, from 25.7 to 38.7 cm."
+DN-114,286,block,Possible blockage,39,"Flow ≤ 1 L/min for 10 s. Depth rose 13.4 cm, from 25.6 to 39.0 cm."
+DN-129,286,block,Possible blockage,42,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 28.1 to 42.0 cm."
+DN-134,286,block,Possible blockage,39.2,"Flow ≤ 1 L/min for 10 s. Depth rose 13.5 cm, from 25.7 to 39.2 cm."
+DN-139,286,block,Possible blockage,38.6,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 24.7 to 38.6 cm."
+DN-159,286,block,Possible blockage,38.5,"Flow ≤ 1 L/min for 10 s. Depth rose 13.1 cm, from 25.4 to 38.5 cm."
+DN-39,287,block,Possible blockage,36.5,"Flow ≤ 1 L/min for 10 s. Depth rose 12.8 cm, from 23.7 to 36.5 cm."
+DN-89,287,block,Possible blockage,38.8,"Flow ≤ 1 L/min for 10 s. Depth rose 13.0 cm, from 25.8 to 38.8 cm."
+DN-15,288,block,Possible blockage,40.5,"Flow ≤ 1 L/min for 10 s. Depth rose 13.6 cm, from 26.9 to 40.5 cm."
+DN-104,288,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-169,288,block,Possible blockage,40.2,"Flow ≤ 1 L/min for 10 s. Depth rose 14.8 cm, from 25.4 to 40.2 cm."
+DN-79,289,block,Possible blockage,42.4,"Flow ≤ 1 L/min for 10 s. Depth rose 12.2 cm, from 30.2 to 42.4 cm."
+DN-129,289,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-74,290,block,Possible blockage,36.8,"Flow ≤ 1 L/min for 10 s. Depth rose 14.2 cm, from 22.6 to 36.8 cm."
+DN-99,290,block,Possible blockage,36.6,"Flow ≤ 1 L/min for 10 s. Depth rose 13.6 cm, from 23.0 to 36.6 cm."
+DN-179,290,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-11,291,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-27,291,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-29,291,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-34,291,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-124,291,block,Possible blockage,37.1,"Flow ≤ 1 L/min for 10 s. Depth rose 12.4 cm, from 24.7 to 37.1 cm."
+DN-19,292,block,Possible blockage,39.6,"Flow ≤ 1 L/min for 10 s. Depth rose 12.3 cm, from 27.3 to 39.6 cm."
+DN-49,292,block,Possible blockage,38.5,"Flow ≤ 1 L/min for 10 s. Depth rose 12.2 cm, from 26.3 to 38.5 cm."
+DN-69,292,block,Possible blockage,40.1,"Flow ≤ 1 L/min for 10 s. Depth rose 12.2 cm, from 27.9 to 40.1 cm."
+DN-94,292,block,Possible blockage,37.1,"Flow ≤ 1 L/min for 10 s. Depth rose 12.4 cm, from 24.7 to 37.1 cm."
+DN-109,292,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-144,292,block,Possible blockage,37.9,"Flow ≤ 1 L/min for 10 s. Depth rose 12.6 cm, from 25.3 to 37.9 cm."
+DN-15,293,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-64,293,block,Possible blockage,39.8,"Flow ≤ 1 L/min for 10 s. Depth rose 11.6 cm, from 28.2 to 39.8 cm."
+DN-79,293,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-84,293,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-114,293,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-134,293,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-139,293,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-164,293,block,Possible blockage,40.6,"Flow ≤ 1 L/min for 10 s. Depth rose 11.5 cm, from 29.1 to 40.6 cm."
+DN-169,293,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-59,294,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-104,294,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-154,294,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-159,294,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-174,294,block,Possible blockage,39.4,"Flow ≤ 1 L/min for 10 s. Depth rose 12.4 cm, from 27.0 to 39.4 cm."
+DN-44,295,block,Possible blockage,42.7,"Flow ≤ 1 L/min for 10 s. Depth rose 12.1 cm, from 30.6 to 42.7 cm."
+DN-54,295,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-89,295,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-119,295,block,Possible blockage,40.4,"Flow ≤ 1 L/min for 10 s. Depth rose 11.7 cm, from 28.7 to 40.4 cm."
+DN-129,295,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-179,295,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-11,297,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-27,297,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-39,297,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-149,297,block,Possible blockage,41.4,"Flow ≤ 1 L/min for 10 s. Depth rose 11.5 cm, from 29.9 to 41.4 cm."
+DN-19,298,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-29,298,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-34,298,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-44,298,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-69,298,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-74,298,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-109,298,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-164,298,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-49,299,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-99,299,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-114,299,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-169,299,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-15,300,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-59,300,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-64,300,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-79,300,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-84,300,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-134,300,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-139,300,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-144,300,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-159,300,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-89,301,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-94,301,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-119,301,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-124,301,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-154,301,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-54,302,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-149,302,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-174,302,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-44,304,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-69,304,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-19,305,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-39,305,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-74,305,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-99,305,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-164,305,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-23,306,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-23,306,block,Possible blockage,45.5,"Flow ≤ 1 L/min for 10 s. Depth rose 10.0 cm, from 35.5 to 45.5 cm."
+DN-49,306,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-144,306,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-64,308,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-94,308,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-124,308,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-119,309,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-149,309,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-174,310,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-23,312,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-79,316,spill_ok,Overflow stopped,45,Freeboard restored.
+DN-27,317,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-154,317,spill_ok,Overflow stopped,46.6,Freeboard restored.
+DN-179,317,spill_ok,Overflow stopped,46.5,Freeboard restored.
+DN-29,318,spill_ok,Overflow stopped,44.8,Freeboard restored.
+DN-79,318,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-84,318,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-104,318,spill_ok,Overflow stopped,44.8,Freeboard restored.
+DN-109,318,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-134,318,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-159,318,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-27,319,level_ok,Level recovered,40.9,"40.9 cm, below the reset threshold."
+DN-34,319,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-54,319,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-84,319,level_ok,Level recovered,41.9,"41.9 cm, below the reset threshold."
+DN-109,319,level_ok,Level recovered,41.9,"41.9 cm, below the reset threshold."
+DN-129,319,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-134,319,level_ok,Level recovered,42,"42.0 cm, below the reset threshold."
+DN-154,319,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-159,319,level_ok,Level recovered,42,"42.0 cm, below the reset threshold."
+DN-179,319,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-11,320,spill_ok,Overflow stopped,45,Freeboard restored.
+DN-15,320,spill_ok,Overflow stopped,44.3,Freeboard restored.
+DN-29,320,level_ok,Level recovered,40.2,"40.2 cm, below the reset threshold."
+DN-59,320,spill_ok,Overflow stopped,44.7,Freeboard restored.
+DN-64,320,spill_ok,Overflow stopped,44.8,Freeboard restored.
+DN-104,320,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-164,320,spill_ok,Overflow stopped,44.8,Freeboard restored.
+DN-15,321,level_ok,Level recovered,41.9,"41.9 cm, below the reset threshold."
+DN-34,321,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-39,321,spill_ok,Overflow stopped,47,Freeboard restored.
+DN-54,321,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-114,321,spill_ok,Overflow stopped,46.5,Freeboard restored.
+DN-139,321,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-11,322,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-44,322,spill_ok,Overflow stopped,45,Freeboard restored.
+DN-59,322,level_ok,Level recovered,40.1,"40.1 cm, below the reset threshold."
+DN-64,322,level_ok,Level recovered,40.1,"40.1 cm, below the reset threshold."
+DN-89,322,spill_ok,Overflow stopped,44.9,Freeboard restored.
+DN-119,322,spill_ok,Overflow stopped,44.9,Freeboard restored.
+DN-129,322,level_ok,Level recovered,40,"40.0 cm, below the reset threshold."
+DN-164,322,level_ok,Level recovered,40.1,"40.1 cm, below the reset threshold."
+DN-79,323,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-114,323,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-139,323,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-169,323,spill_ok,Overflow stopped,46.6,Freeboard restored.
+DN-27,324,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-39,324,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-44,324,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-49,324,spill_ok,Overflow stopped,44.3,Freeboard restored.
+DN-84,324,block_ok,Flow recovered,33.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-89,324,level_ok,Level recovered,40.4,"40.4 cm, below the reset threshold."
+DN-109,324,block_ok,Flow recovered,33.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-119,324,level_ok,Level recovered,40.2,"40.2 cm, below the reset threshold."
+DN-134,324,block_ok,Flow recovered,34,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-149,324,spill_ok,Overflow stopped,44.8,Freeboard restored.
+DN-154,324,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-159,324,block_ok,Flow recovered,33.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-179,324,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-19,325,spill_ok,Overflow stopped,46.3,Freeboard restored.
+DN-29,325,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-49,325,level_ok,Level recovered,41.8,"41.8 cm, below the reset threshold."
+DN-69,325,spill_ok,Overflow stopped,46.3,Freeboard restored.
+DN-74,325,spill_ok,Overflow stopped,46.6,Freeboard restored.
+DN-94,325,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-99,325,spill_ok,Overflow stopped,46.3,Freeboard restored.
+DN-104,325,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-124,325,spill_ok,Overflow stopped,46.8,Freeboard restored.
+DN-144,325,spill_ok,Overflow stopped,46.1,Freeboard restored.
+DN-169,325,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-15,326,block_ok,Flow recovered,33.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-34,326,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-54,326,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-149,326,level_ok,Level recovered,40.2,"40.2 cm, below the reset threshold."
+DN-11,327,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-19,327,level_ok,Level recovered,42,"42.0 cm, below the reset threshold."
+DN-59,327,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-64,327,block_ok,Flow recovered,32.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-69,327,level_ok,Level recovered,42,"42.0 cm, below the reset threshold."
+DN-74,327,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-94,327,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-99,327,level_ok,Level recovered,41.2,"41.2 cm, below the reset threshold."
+DN-124,327,level_ok,Level recovered,41.7,"41.7 cm, below the reset threshold."
+DN-129,327,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-144,327,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-164,327,block_ok,Flow recovered,32.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-174,327,spill_ok,Overflow stopped,46,Freeboard restored.
+DN-114,328,block_ok,Flow recovered,34.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-139,328,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-39,329,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-44,329,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-89,329,block_ok,Flow recovered,33.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-119,329,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-174,329,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-23,330,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-49,330,block_ok,Flow recovered,33.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-169,330,block_ok,Flow recovered,33.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-149,331,block_ok,Flow recovered,32.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-19,332,block_ok,Flow recovered,34.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-69,332,block_ok,Flow recovered,34.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-74,332,block_ok,Flow recovered,33.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-94,332,block_ok,Flow recovered,32.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-99,332,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-124,332,block_ok,Flow recovered,33.4,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-144,332,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-23,333,level_ok,Level recovered,40.3,"40.3 cm, below the reset threshold."
+DN-174,334,block_ok,Flow recovered,33.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-23,338,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-06,365,block,Possible blockage,38.3,"Flow ≤ 1 L/min for 10 s. Depth rose 14.4 cm, from 23.9 to 38.3 cm."
+DN-55,365,block,Possible blockage,39.1,"Flow ≤ 1 L/min for 10 s. Depth rose 13.8 cm, from 25.3 to 39.1 cm."
+DN-155,365,block,Possible blockage,40.4,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 26.5 to 40.4 cm."
+DN-180,365,block,Possible blockage,38.6,"Flow ≤ 1 L/min for 10 s. Depth rose 14.0 cm, from 24.6 to 38.6 cm."
+DN-80,366,block,Possible blockage,39.6,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 25.7 to 39.6 cm."
+DN-105,366,block,Possible blockage,40.6,"Flow ≤ 1 L/min for 10 s. Depth rose 14.1 cm, from 26.5 to 40.6 cm."
+DN-35,367,block,Possible blockage,39.2,"Flow ≤ 1 L/min for 10 s. Depth rose 14.4 cm, from 24.8 to 39.2 cm."
+DN-160,367,block,Possible blockage,39.7,"Flow ≤ 1 L/min for 10 s. Depth rose 14.2 cm, from 25.5 to 39.7 cm."
+DN-12,368,block,Possible blockage,41,"Flow ≤ 1 L/min for 10 s. Depth rose 14.6 cm, from 26.4 to 41.0 cm."
+DN-65,369,block,Possible blockage,39.6,"Flow ≤ 1 L/min for 10 s. Depth rose 14.4 cm, from 25.2 to 39.6 cm."
+DN-90,369,block,Possible blockage,40.6,"Flow ≤ 1 L/min for 10 s. Depth rose 14.5 cm, from 26.1 to 40.6 cm."
+DN-115,369,block,Possible blockage,39.5,"Flow ≤ 1 L/min for 10 s. Depth rose 14.0 cm, from 25.5 to 39.5 cm."
+DN-155,370,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-20,371,block,Possible blockage,40.9,"Flow ≤ 1 L/min for 10 s. Depth rose 13.9 cm, from 27.0 to 40.9 cm."
+DN-30,371,block,Possible blockage,44.2,"Flow ≤ 1 L/min for 10 s. Depth rose 12.6 cm, from 31.6 to 44.2 cm."
+DN-105,371,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-120,371,block,Possible blockage,38.2,"Flow ≤ 1 L/min for 10 s. Depth rose 13.8 cm, from 24.4 to 38.2 cm."
+DN-130,371,block,Possible blockage,43.3,"Flow ≤ 1 L/min for 10 s. Depth rose 11.6 cm, from 31.7 to 43.3 cm."
+DN-145,371,block,Possible blockage,39.3,"Flow ≤ 1 L/min for 10 s. Depth rose 13.7 cm, from 25.6 to 39.3 cm."
+DN-30,372,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-45,372,block,Possible blockage,39.3,"Flow ≤ 1 L/min for 10 s. Depth rose 14.0 cm, from 25.3 to 39.3 cm."
+DN-55,372,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-80,372,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-170,372,block,Possible blockage,41.4,"Flow ≤ 1 L/min for 10 s. Depth rose 13.7 cm, from 27.7 to 41.4 cm."
+DN-180,372,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-06,373,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-12,373,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-24,373,block,Possible blockage,42,"Flow ≤ 1 L/min for 10 s. Depth rose 14.5 cm, from 27.5 to 42.0 cm."
+DN-35,373,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-50,373,block,Possible blockage,39.7,"Flow ≤ 1 L/min for 10 s. Depth rose 14.7 cm, from 25.0 to 39.7 cm."
+DN-60,373,block,Possible blockage,41.9,"Flow ≤ 1 L/min for 10 s. Depth rose 12.6 cm, from 29.3 to 41.9 cm."
+DN-100,373,block,Possible blockage,39.6,"Flow ≤ 1 L/min for 10 s. Depth rose 14.3 cm, from 25.3 to 39.6 cm."
+DN-130,373,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-150,373,block,Possible blockage,37.3,"Flow ≤ 1 L/min for 10 s. Depth rose 13.4 cm, from 23.9 to 37.3 cm."
+DN-90,374,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-125,374,block,Possible blockage,39.7,"Flow ≤ 1 L/min for 10 s. Depth rose 13.4 cm, from 26.3 to 39.7 cm."
+DN-160,374,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-08,375,block,Possible blockage,42.1,"Flow ≤ 1 L/min for 10 s. Depth rose 12.5 cm, from 29.6 to 42.1 cm."
+DN-115,375,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-140,375,block,Possible blockage,40.9,"Flow ≤ 1 L/min for 10 s. Depth rose 10.9 cm, from 30.0 to 40.9 cm."
+DN-20,376,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-65,376,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-170,376,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-24,377,level,Maximum level reached,45.7,45.7 cm depth met the 45 cm limit.
+DN-60,377,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-70,377,block,Possible blockage,43.8,"Flow ≤ 1 L/min for 10 s. Depth rose 12.8 cm, from 31.0 to 43.8 cm."
+DN-95,377,block,Possible blockage,41.2,"Flow ≤ 1 L/min for 10 s. Depth rose 12.0 cm, from 29.2 to 41.2 cm."
+DN-105,377,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-155,377,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-45,378,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-145,378,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-08,379,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-12,379,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-30,379,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-50,379,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-55,379,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-70,379,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-80,379,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-100,379,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-120,379,level,Maximum level reached,45.4,45.4 cm depth met the 45 cm limit.
+DN-175,379,block,Possible blockage,41.4,"Flow ≤ 1 L/min for 10 s. Depth rose 11.4 cm, from 30.0 to 41.4 cm."
+DN-180,379,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-06,380,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-35,380,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-125,380,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-130,380,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-160,380,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-90,381,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-135,381,level,Maximum level reached,45,45.0 cm depth met the 45 cm limit.
+DN-140,381,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-20,382,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-40,382,level,Maximum level reached,45.1,45.1 cm depth met the 45 cm limit.
+DN-85,382,level,Maximum level reached,45.8,45.8 cm depth met the 45 cm limit.
+DN-85,382,block,Possible blockage,45.8,"Flow ≤ 1 L/min for 10 s. Depth rose 9.9 cm, from 35.9 to 45.8 cm."
+DN-95,382,level,Maximum level reached,45.3,45.3 cm depth met the 45 cm limit.
+DN-110,382,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-110,382,block,Possible blockage,45.5,"Flow ≤ 1 L/min for 10 s. Depth rose 9.3 cm, from 36.2 to 45.5 cm."
+DN-115,382,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-135,382,block,Possible blockage,45.9,"Flow ≤ 1 L/min for 10 s. Depth rose 9.9 cm, from 36.0 to 45.9 cm."
+DN-150,382,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-170,382,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-24,383,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-65,383,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-40,384,block,Possible blockage,46.7,"Flow ≤ 1 L/min for 10 s. Depth rose 9.8 cm, from 36.9 to 46.7 cm."
+DN-45,384,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-60,384,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-165,384,level,Maximum level reached,45.2,45.2 cm depth met the 45 cm limit.
+DN-165,384,block,Possible blockage,45.2,"Flow ≤ 1 L/min for 10 s. Depth rose 10.1 cm, from 35.1 to 45.2 cm."
+DN-175,384,level,Maximum level reached,45.5,45.5 cm depth met the 45 cm limit.
+DN-70,385,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-100,385,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-145,385,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-08,386,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-120,386,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-50,387,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-75,387,level,Maximum level reached,45.6,45.6 cm depth met the 45 cm limit.
+DN-125,387,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-140,387,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-75,388,block,Possible blockage,46.3,"Flow ≤ 1 L/min for 10 s. Depth rose 9.7 cm, from 36.6 to 46.3 cm."
+DN-85,388,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-110,388,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-135,388,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-40,389,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-95,389,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-150,389,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-165,391,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-175,391,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-75,393,spill,Overflow,50,Channel storage full. Excess volume is counted as spill.
+DN-80,397,spill_ok,Overflow stopped,47,Freeboard restored.
+DN-30,398,spill_ok,Overflow stopped,44.5,Freeboard restored.
+DN-105,398,spill_ok,Overflow stopped,43.9,Freeboard restored.
+DN-130,398,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-06,399,spill_ok,Overflow stopped,46.3,Freeboard restored.
+DN-12,399,spill_ok,Overflow stopped,47,Freeboard restored.
+DN-30,399,level_ok,Level recovered,41.9,"41.9 cm, below the reset threshold."
+DN-55,399,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-80,399,level_ok,Level recovered,41,"41.0 cm, below the reset threshold."
+DN-105,399,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-130,399,level_ok,Level recovered,41.7,"41.7 cm, below the reset threshold."
+DN-155,399,spill_ok,Overflow stopped,45.5,Freeboard restored.
+DN-180,399,spill_ok,Overflow stopped,46.6,Freeboard restored.
+DN-60,400,spill_ok,Overflow stopped,44.3,Freeboard restored.
+DN-06,401,level_ok,Level recovered,40.8,"40.8 cm, below the reset threshold."
+DN-12,401,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-35,401,spill_ok,Overflow stopped,46.4,Freeboard restored.
+DN-55,401,level_ok,Level recovered,41,"41.0 cm, below the reset threshold."
+DN-60,401,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-155,401,level_ok,Level recovered,40.5,"40.5 cm, below the reset threshold."
+DN-160,401,spill_ok,Overflow stopped,46.6,Freeboard restored.
+DN-180,401,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-08,402,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-140,402,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-08,403,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-35,403,level_ok,Level recovered,41,"41.0 cm, below the reset threshold."
+DN-65,403,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-90,403,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-115,403,spill_ok,Overflow stopped,45.2,Freeboard restored.
+DN-140,403,level_ok,Level recovered,41.7,"41.7 cm, below the reset threshold."
+DN-160,403,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-30,404,block_ok,Flow recovered,33.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-45,404,spill_ok,Overflow stopped,43.7,Freeboard restored.
+DN-70,404,spill_ok,Overflow stopped,44.4,Freeboard restored.
+DN-80,404,block_ok,Flow recovered,32.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-95,404,spill_ok,Overflow stopped,44.3,Freeboard restored.
+DN-105,404,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-130,404,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-170,404,spill_ok,Overflow stopped,44,Freeboard restored.
+DN-20,405,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-45,405,level_ok,Level recovered,41,"41.0 cm, below the reset threshold."
+DN-65,405,level_ok,Level recovered,40,"40.0 cm, below the reset threshold."
+DN-70,405,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-90,405,level_ok,Level recovered,39.9,"39.9 cm, below the reset threshold."
+DN-95,405,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-115,405,level_ok,Level recovered,39.9,"39.9 cm, below the reset threshold."
+DN-120,405,spill_ok,Overflow stopped,46.5,Freeboard restored.
+DN-145,405,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-170,405,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-06,406,block_ok,Flow recovered,32.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-12,406,block_ok,Flow recovered,32.7,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-55,406,block_ok,Flow recovered,32.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-60,406,block_ok,Flow recovered,33.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-85,406,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-110,406,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-125,406,spill_ok,Overflow stopped,43.9,Freeboard restored.
+DN-135,406,spill_ok,Overflow stopped,45.7,Freeboard restored.
+DN-155,406,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-175,406,spill_ok,Overflow stopped,44.2,Freeboard restored.
+DN-180,406,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-20,407,level_ok,Level recovered,40.1,"40.1 cm, below the reset threshold."
+DN-24,407,spill_ok,Overflow stopped,46.7,Freeboard restored.
+DN-50,407,spill_ok,Overflow stopped,45.3,Freeboard restored.
+DN-100,407,spill_ok,Overflow stopped,46.7,Freeboard restored.
+DN-120,407,level_ok,Level recovered,41.1,"41.1 cm, below the reset threshold."
+DN-125,407,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-145,407,level_ok,Level recovered,40,"40.0 cm, below the reset threshold."
+DN-150,407,spill_ok,Overflow stopped,46.3,Freeboard restored.
+DN-175,407,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-08,408,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-35,408,block_ok,Flow recovered,32.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-40,408,spill_ok,Overflow stopped,45.9,Freeboard restored.
+DN-85,408,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-110,408,level_ok,Level recovered,41.6,"41.6 cm, below the reset threshold."
+DN-135,408,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-140,408,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-160,408,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-165,408,spill_ok,Overflow stopped,45.7,Freeboard restored.
+DN-24,409,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-50,409,level_ok,Level recovered,40,"40.0 cm, below the reset threshold."
+DN-100,409,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-150,409,level_ok,Level recovered,40.8,"40.8 cm, below the reset threshold."
+DN-40,410,level_ok,Level recovered,41.5,"41.5 cm, below the reset threshold."
+DN-45,410,block_ok,Flow recovered,32.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-65,410,block_ok,Flow recovered,32.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-70,410,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-90,410,block_ok,Flow recovered,32.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-95,410,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-115,410,block_ok,Flow recovered,32,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-165,410,level_ok,Level recovered,41.3,"41.3 cm, below the reset threshold."
+DN-170,410,block_ok,Flow recovered,33.6,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-20,412,block_ok,Flow recovered,32.5,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-75,412,spill_ok,Overflow stopped,45.8,Freeboard restored.
+DN-120,412,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-125,412,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-145,412,block_ok,Flow recovered,32.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-175,412,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-85,413,block_ok,Flow recovered,33.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-110,413,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-135,413,block_ok,Flow recovered,32.9,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-24,414,block_ok,Flow recovered,33.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-50,414,block_ok,Flow recovered,32.1,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-75,414,level_ok,Level recovered,41.4,"41.4 cm, below the reset threshold."
+DN-100,414,block_ok,Flow recovered,33.3,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-150,414,block_ok,Flow recovered,32.2,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-40,415,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-165,415,block_ok,Flow recovered,32.8,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-75,419,block_ok,Flow recovered,33,Flow ≥ 4 L/min and gap ≥ 8 cm for 5 s.
+DN-01,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-05,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-09,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-13,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-17,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-21,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-25,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-29,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-33,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-37,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-41,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-45,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-49,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-53,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-57,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-61,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-65,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-69,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-73,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-77,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-81,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-85,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-89,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-93,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-97,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-101,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-105,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-109,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-113,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-117,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-121,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-125,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-129,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-133,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-137,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-141,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-145,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-149,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-153,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-157,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-161,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-165,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-169,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-173,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-177,510,echo,Missing echo,,No depth measurement. Level evaluation suspended.
+DN-01,525,echo_ok,Echo restored,18.4,Air gap available again.
+DN-03,525,gas,ADC excursion,18.2,2733 raw counts. Gas concentration unknown.
+DN-05,525,echo_ok,Echo restored,17.1,Air gap available again.
+DN-07,525,gas,ADC excursion,19.2,2739 raw counts. Gas concentration unknown.
+DN-09,525,echo_ok,Echo restored,18,Air gap available again.
+DN-11,525,gas,ADC excursion,21.9,2721 raw counts. Gas concentration unknown.
+DN-13,525,echo_ok,Echo restored,19,Air gap available again.
+DN-15,525,gas,ADC excursion,21.6,2729 raw counts. Gas concentration unknown.
+DN-17,525,echo_ok,Echo restored,18.6,Air gap available again.
+DN-19,525,gas,ADC excursion,22,2713 raw counts. Gas concentration unknown.
+DN-21,525,echo_ok,Echo restored,16.8,Air gap available again.
+DN-23,525,gas,ADC excursion,22.1,2727 raw counts. Gas concentration unknown.
+DN-25,525,echo_ok,Echo restored,18.1,Air gap available again.
+DN-27,525,gas,ADC excursion,21.6,2708 raw counts. Gas concentration unknown.
+DN-29,525,echo_ok,Echo restored,22.1,Air gap available again.
+DN-31,525,gas,ADC excursion,15.9,2703 raw counts. Gas concentration unknown.
+DN-33,525,echo_ok,Echo restored,19.9,Air gap available again.
+DN-35,525,gas,ADC excursion,23.7,2714 raw counts. Gas concentration unknown.
+DN-37,525,echo_ok,Echo restored,16.9,Air gap available again.
+DN-39,525,gas,ADC excursion,21.3,2734 raw counts. Gas concentration unknown.
+DN-41,525,echo_ok,Echo restored,15.6,Air gap available again.
+DN-43,525,gas,ADC excursion,20.1,2705 raw counts. Gas concentration unknown.
+DN-45,525,echo_ok,Echo restored,22.8,Air gap available again.
+DN-47,525,gas,ADC excursion,16.6,2740 raw counts. Gas concentration unknown.
+DN-49,525,echo_ok,Echo restored,20.3,Air gap available again.
+DN-51,525,gas,ADC excursion,17.4,2728 raw counts. Gas concentration unknown.
+DN-53,525,echo_ok,Echo restored,18,Air gap available again.
+DN-55,525,gas,ADC excursion,22,2703 raw counts. Gas concentration unknown.
+DN-57,525,echo_ok,Echo restored,18.3,Air gap available again.
+DN-59,525,gas,ADC excursion,21.7,2732 raw counts. Gas concentration unknown.
+DN-61,525,echo_ok,Echo restored,17.1,Air gap available again.
+DN-63,525,gas,ADC excursion,18.7,2726 raw counts. Gas concentration unknown.
+DN-65,525,echo_ok,Echo restored,23.1,Air gap available again.
+DN-67,525,gas,ADC excursion,18.3,2722 raw counts. Gas concentration unknown.
+DN-69,525,echo_ok,Echo restored,22.6,Air gap available again.
+DN-71,525,gas,ADC excursion,15.7,2715 raw counts. Gas concentration unknown.
+DN-73,525,echo_ok,Echo restored,19.3,Air gap available again.
+DN-75,525,gas,ADC excursion,22.9,2702 raw counts. Gas concentration unknown.
+DN-77,525,echo_ok,Echo restored,17.4,Air gap available again.
+DN-79,525,gas,ADC excursion,21.1,2732 raw counts. Gas concentration unknown.
+DN-81,525,echo_ok,Echo restored,18.3,Air gap available again.
+DN-83,525,gas,ADC excursion,18.9,2710 raw counts. Gas concentration unknown.
+DN-85,525,echo_ok,Echo restored,22.7,Air gap available again.
+DN-87,525,gas,ADC excursion,17.7,2707 raw counts. Gas concentration unknown.
+DN-89,525,echo_ok,Echo restored,22.5,Air gap available again.
+DN-91,525,gas,ADC excursion,16,2704 raw counts. Gas concentration unknown.
+DN-93,525,echo_ok,Echo restored,19.4,Air gap available again.
+DN-95,525,gas,ADC excursion,23.3,2725 raw counts. Gas concentration unknown.
+DN-97,525,echo_ok,Echo restored,17,Air gap available again.
+DN-99,525,gas,ADC excursion,21.3,2725 raw counts. Gas concentration unknown.
+DN-101,525,echo_ok,Echo restored,16.8,Air gap available again.
+DN-103,525,gas,ADC excursion,20.1,2704 raw counts. Gas concentration unknown.
+DN-105,525,echo_ok,Echo restored,23.9,Air gap available again.
+DN-107,525,gas,ADC excursion,18.8,2731 raw counts. Gas concentration unknown.
+DN-109,525,echo_ok,Echo restored,22.3,Air gap available again.
+DN-111,525,gas,ADC excursion,16.7,2717 raw counts. Gas concentration unknown.
+DN-113,525,echo_ok,Echo restored,19.7,Air gap available again.
+DN-115,525,gas,ADC excursion,23.3,2708 raw counts. Gas concentration unknown.
+DN-117,525,echo_ok,Echo restored,16.1,Air gap available again.
+DN-119,525,gas,ADC excursion,21,2734 raw counts. Gas concentration unknown.
+DN-121,525,echo_ok,Echo restored,19,Air gap available again.
+DN-123,525,gas,ADC excursion,18.6,2702 raw counts. Gas concentration unknown.
+DN-125,525,echo_ok,Echo restored,21.9,Air gap available again.
+DN-127,525,gas,ADC excursion,17.4,2712 raw counts. Gas concentration unknown.
+DN-129,525,echo_ok,Echo restored,21.8,Air gap available again.
+DN-131,525,gas,ADC excursion,17.8,2716 raw counts. Gas concentration unknown.
+DN-133,525,echo_ok,Echo restored,19.5,Air gap available again.
+DN-135,525,gas,ADC excursion,23.7,2707 raw counts. Gas concentration unknown.
+DN-137,525,echo_ok,Echo restored,15.8,Air gap available again.
+DN-139,525,gas,ADC excursion,20.4,2720 raw counts. Gas concentration unknown.
+DN-141,525,echo_ok,Echo restored,15.2,Air gap available again.
+DN-143,525,gas,ADC excursion,19,2711 raw counts. Gas concentration unknown.
+DN-145,525,echo_ok,Echo restored,22.9,Air gap available again.
+DN-147,525,gas,ADC excursion,16.4,2709 raw counts. Gas concentration unknown.
+DN-149,525,echo_ok,Echo restored,21.1,Air gap available again.
+DN-151,525,gas,ADC excursion,16.8,2732 raw counts. Gas concentration unknown.
+DN-153,525,echo_ok,Echo restored,19,Air gap available again.
+DN-155,525,gas,ADC excursion,23.6,2737 raw counts. Gas concentration unknown.
+DN-157,525,echo_ok,Echo restored,16.1,Air gap available again.
+DN-159,525,gas,ADC excursion,21.4,2730 raw counts. Gas concentration unknown.
+DN-161,525,echo_ok,Echo restored,16.3,Air gap available again.
+DN-163,525,gas,ADC excursion,19.6,2706 raw counts. Gas concentration unknown.
+DN-165,525,echo_ok,Echo restored,22.8,Air gap available again.
+DN-167,525,gas,ADC excursion,17.5,2730 raw counts. Gas concentration unknown.
+DN-169,525,echo_ok,Echo restored,22.3,Air gap available again.
+DN-171,525,gas,ADC excursion,16.4,2717 raw counts. Gas concentration unknown.
+DN-173,525,echo_ok,Echo restored,18.1,Air gap available again.
+DN-175,525,gas,ADC excursion,22.3,2705 raw counts. Gas concentration unknown.
+DN-177,525,echo_ok,Echo restored,19.1,Air gap available again.
+DN-179,525,gas,ADC excursion,21.5,2719 raw counts. Gas concentration unknown.
+DN-02,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-06,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-10,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-14,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-18,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-22,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-26,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-30,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-34,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-38,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-42,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-46,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-50,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-54,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-58,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-62,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-66,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-70,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-74,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-78,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-82,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-86,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-90,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-94,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-98,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-102,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-106,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-110,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-114,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-118,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-122,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-126,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-130,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-134,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-138,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-142,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-146,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-150,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-154,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-158,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-162,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-166,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-170,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-174,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-178,539,offline,Communications lost,,No valid packet for 30 seconds.
+DN-03,544,gas_ok,ADC recovered,18,Signal below reset threshold.
+DN-07,544,gas_ok,ADC recovered,18,Signal below reset threshold.
+DN-11,544,gas_ok,ADC recovered,18.8,Signal below reset threshold.
+DN-15,544,gas_ok,ADC recovered,18.8,Signal below reset threshold.
+DN-19,544,gas_ok,ADC recovered,19,Signal below reset threshold.
+DN-23,544,gas_ok,ADC recovered,19,Signal below reset threshold.
+DN-27,544,gas_ok,ADC recovered,18.6,Signal below reset threshold.
+DN-31,544,gas_ok,ADC recovered,17.6,Signal below reset threshold.
+DN-35,544,gas_ok,ADC recovered,19.6,Signal below reset threshold.
+DN-39,544,gas_ok,ADC recovered,18,Signal below reset threshold.
+DN-43,544,gas_ok,ADC recovered,18,Signal below reset threshold.
+DN-47,544,gas_ok,ADC recovered,15.9,Signal below reset threshold.
+DN-51,544,gas_ok,ADC recovered,17.3,Signal below reset threshold.
+DN-55,544,gas_ok,ADC recovered,18.9,Signal below reset threshold.
+DN-59,544,gas_ok,ADC recovered,18.3,Signal below reset threshold.
+DN-63,544,gas_ok,ADC recovered,16.8,Signal below reset threshold.
+DN-67,544,gas_ok,ADC recovered,17.5,Signal below reset threshold.
+DN-71,544,gas_ok,ADC recovered,17,Signal below reset threshold.
+DN-75,544,gas_ok,ADC recovered,19.5,Signal below reset threshold.
+DN-79,544,gas_ok,ADC recovered,18,Signal below reset threshold.
+DN-83,544,gas_ok,ADC recovered,17.9,Signal below reset threshold.
+DN-87,544,gas_ok,ADC recovered,16.1,Signal below reset threshold.
+DN-91,544,gas_ok,ADC recovered,16.3,Signal below reset threshold.
+DN-95,544,gas_ok,ADC recovered,19.4,Signal below reset threshold.
+DN-99,544,gas_ok,ADC recovered,18.5,Signal below reset threshold.
+DN-103,544,gas_ok,ADC recovered,17.6,Signal below reset threshold.
+DN-107,544,gas_ok,ADC recovered,17.1,Signal below reset threshold.
+DN-111,544,gas_ok,ADC recovered,17.2,Signal below reset threshold.
+DN-115,544,gas_ok,ADC recovered,19.9,Signal below reset threshold.
+DN-119,544,gas_ok,ADC recovered,17.6,Signal below reset threshold.
+DN-123,544,gas_ok,ADC recovered,18.2,Signal below reset threshold.
+DN-127,544,gas_ok,ADC recovered,17,Signal below reset threshold.
+DN-131,544,gas_ok,ADC recovered,16.1,Signal below reset threshold.
+DN-135,544,gas_ok,ADC recovered,20,Signal below reset threshold.
+DN-139,544,gas_ok,ADC recovered,17.6,Signal below reset threshold.
+DN-143,544,gas_ok,ADC recovered,17.3,Signal below reset threshold.
+DN-147,544,gas_ok,ADC recovered,17,Signal below reset threshold.
+DN-151,544,gas_ok,ADC recovered,18.1,Signal below reset threshold.
+DN-155,544,gas_ok,ADC recovered,20,Signal below reset threshold.
+DN-159,544,gas_ok,ADC recovered,18,Signal below reset threshold.
+DN-163,544,gas_ok,ADC recovered,17.7,Signal below reset threshold.
+DN-167,544,gas_ok,ADC recovered,17,Signal below reset threshold.
+DN-171,544,gas_ok,ADC recovered,16.2,Signal below reset threshold.
+DN-175,544,gas_ok,ADC recovered,18.4,Signal below reset threshold.
+DN-179,544,gas_ok,ADC recovered,18.1,Signal below reset threshold.
+DN-02,550,offline_ok,Link restored,18.1,Packets received.
+DN-06,550,offline_ok,Link restored,17.8,Packets received.
+DN-10,550,offline_ok,Link restored,16.4,Packets received.
+DN-14,550,offline_ok,Link restored,17.7,Packets received.
+DN-18,550,offline_ok,Link restored,17,Packets received.
+DN-22,550,offline_ok,Link restored,16.8,Packets received.
+DN-26,550,offline_ok,Link restored,15,Packets received.
+DN-30,550,offline_ok,Link restored,19.5,Packets received.
+DN-34,550,offline_ok,Link restored,17.8,Packets received.
+DN-38,550,offline_ok,Link restored,16.2,Packets received.
+DN-42,550,offline_ok,Link restored,16.9,Packets received.
+DN-46,550,offline_ok,Link restored,17.9,Packets received.
+DN-50,550,offline_ok,Link restored,18.3,Packets received.
+DN-54,550,offline_ok,Link restored,17.3,Packets received.
+DN-58,550,offline_ok,Link restored,17.1,Packets received.
+DN-62,550,offline_ok,Link restored,15.8,Packets received.
+DN-66,550,offline_ok,Link restored,15.4,Packets received.
+DN-70,550,offline_ok,Link restored,19.6,Packets received.
+DN-74,550,offline_ok,Link restored,17.5,Packets received.
+DN-78,550,offline_ok,Link restored,17.5,Packets received.
+DN-82,550,offline_ok,Link restored,16.6,Packets received.
+DN-86,550,offline_ok,Link restored,16.8,Packets received.
+DN-90,550,offline_ok,Link restored,18.8,Packets received.
+DN-94,550,offline_ok,Link restored,17.1,Packets received.
+DN-98,550,offline_ok,Link restored,17.6,Packets received.
+DN-102,550,offline_ok,Link restored,16.2,Packets received.
+DN-106,550,offline_ok,Link restored,16.9,Packets received.
+DN-110,550,offline_ok,Link restored,19.7,Packets received.
+DN-114,550,offline_ok,Link restored,18.9,Packets received.
+DN-118,550,offline_ok,Link restored,17,Packets received.
+DN-122,550,offline_ok,Link restored,15.6,Packets received.
+DN-126,550,offline_ok,Link restored,17.4,Packets received.
+DN-130,550,offline_ok,Link restored,18.6,Packets received.
+DN-134,550,offline_ok,Link restored,18.7,Packets received.
+DN-138,550,offline_ok,Link restored,16,Packets received.
+DN-142,550,offline_ok,Link restored,17.5,Packets received.
+DN-146,550,offline_ok,Link restored,17.7,Packets received.
+DN-150,550,offline_ok,Link restored,17.9,Packets received.
+DN-154,550,offline_ok,Link restored,17,Packets received.
+DN-158,550,offline_ok,Link restored,16.7,Packets received.
+DN-162,550,offline_ok,Link restored,16.9,Packets received.
+DN-166,550,offline_ok,Link restored,19.3,Packets received.
+DN-170,550,offline_ok,Link restored,20,Packets received.
+DN-174,550,offline_ok,Link restored,16.7,Packets received.
+DN-178,550,offline_ok,Link restored,18.2,Packets received.
