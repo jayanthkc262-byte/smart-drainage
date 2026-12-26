@@ -55,6 +55,10 @@ class Handler(BaseHTTPRequestHandler):
         name=unquote(urlsplit(self.path).path).lstrip('/')
         if '\x00' in name or '..' in name.split('/') or '\\' in name or ':' in name:
             return self.send_error(404)
+        if name=='demo.html':
+            # This one public page lives beside the dashboard, outside its asset root.
+            body=(ROOT/'demo.html').read_bytes().replace(b'./DrainWatch/',b'./')
+            return self.output(body,'text/html; charset=utf-8')
         db=self.server.database
         if name=='datasets/manifest.json':
             return self.as_json(MANIFEST)
@@ -99,7 +103,7 @@ def serve(port,open_browser=True):
         print('Checking the data and preparing the local explorer...',flush=True)
         server.database=build()
         address='http://localhost:'+str(server.server_port)+'/'
-        print('Dashboard',address,'\nDatasets ',address+'data/','\nLeave this window open. Press Ctrl+C to stop.',flush=True)
+        print('Dashboard',address,'\nScenario lab',address+'demo.html','\nDatasets ',address+'data/','\nLeave this window open. Press Ctrl+C to stop.',flush=True)
         if open_browser:
             webbrowser.open(address)
         try:
