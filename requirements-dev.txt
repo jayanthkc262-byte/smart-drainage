@@ -1,0 +1,4 @@
+-r requirements.txt
+-r hardware/requirements.txt
+pypdf>=5,<7
+scikit-learn==1.8.0

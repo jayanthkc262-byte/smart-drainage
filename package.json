@@ -1,0 +1,12 @@
+{
+  "name": "smart-drainage",
+  "private": true,
+  "description": "Smart City Drainage Monitoring System with Real-Time Blockage Detection Using IoT and Multi-Sensor Fusion",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "test": "node test.cjs",
+    "evaluate": "node research/evaluate.cjs",
+    "build:relay": "cd mobile-relay && node build.mjs",
+    "test:relay": "cd mobile-relay && node build.mjs && node checks/validate-artifact.mjs && node checks/relay.mjs && node checks/alerts.mjs"
+  }
+}

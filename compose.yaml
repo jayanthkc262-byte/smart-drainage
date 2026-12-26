@@ -1,0 +1,36 @@
+services:
+  backend:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DW_LOCAL: "0"
+      DW_HOME: /data
+    volumes:
+      - storage:/data
+    networks: [bench]
+    healthcheck:
+      test: ["CMD","python","-c","import sqlite3; sqlite3.connect('/data/drain.db').execute('select 1 from devices limit 1')"]
+      interval: 45s
+      timeout: 5s
+      retries: 3
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["80:80","443:443"]
+    environment:
+      DOMAIN: ${DOMAIN:?Supply your private host name}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+    networks:
+      bench:
+        ipv4_address: 172.29.17.2
+networks:
+  bench:
+    ipam:
+      config:
+        - subnet: 172.29.17.0/24
+volumes:
+  storage:
+  certificates:

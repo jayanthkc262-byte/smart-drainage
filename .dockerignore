@@ -1,0 +1,10 @@
+*
+!requirements*.txt
+!api/
+!api/**
+!migrations/
+!migrations/**
+!ml/
+!ml/forest.json
+!manage.py
+**/__pycache__/

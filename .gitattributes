@@ -1,0 +1,12 @@
+* text=auto
+*.cmd text eol=crlf
+datasets/* -text
+*.png binary
+*.ttf binary
+*.pdf binary
+*.py text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.html text eol=lf
+*.css text eol=lf
